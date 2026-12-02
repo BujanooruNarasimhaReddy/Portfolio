@@ -18,10 +18,6 @@ export function getDynamicExperience(startDateStr = CAREER_START_DATE, reference
   const monthPart = months > 0 ? `${months} Month${months !== 1 ? "s" : ""}` : "";
   const fullLabel = [yearPart, monthPart].filter(Boolean).join(" ") || "0 Months";
 
-  const shortYear = years > 0 ? `${years} Yr${years !== 1 ? "s" : ""}` : "";
-  const shortMonth = months > 0 ? `${months} Mo${months !== 1 ? "s" : ""}` : "";
-  const compactLabel = [shortYear, shortMonth].filter(Boolean).join(" ") || "0 Mos";
-
   const decimalYears = (totalMonths / 12).toFixed(1);
 
   return {
@@ -32,7 +28,7 @@ export function getDynamicExperience(startDateStr = CAREER_START_DATE, reference
     years,
     months,
     fullLabel,
-    compactLabel,
+    compactLabel: fullLabel,
     decimalYears,
     decimalPlus: `${decimalYears}+`
   };
@@ -44,7 +40,7 @@ export const personalInfo = {
   fullName: "Bujanooru Narasimha Reddy",
   name: "Narasimha Reddy",
   role: "Frontend Developer (React.js)",
-  experienceYears: dynamicExperience.compactLabel,
+  experienceYears: dynamicExperience.fullLabel,
   experienceFull: dynamicExperience.fullLabel,
   careerStartDate: CAREER_START_DATE,
   email: "reddynarasimha164@gmail.com",
@@ -71,7 +67,7 @@ export const personalInfo = {
 };
 
 export const stats = [
-  { label: "Experience (Since Mar 2024)", value: dynamicExperience.compactLabel, sub: "React.js & Modern Frontend" },
+  { label: "Experience (Since March 2024)", value: dynamicExperience.fullLabel, sub: "React.js & Modern Frontend", isLongText: true },
   { label: "Telecom Enterprise Projects", value: "4", sub: "BSNL & Pyro Holdings Pvt. Ltd." },
   { label: "Screens & Modules Built", value: "85+", sub: "NOC, VAS, CYMN & SCM Portals" },
   { label: "Scale & Performance", value: "54M+", sub: "Devices & Pan-India Circles" }

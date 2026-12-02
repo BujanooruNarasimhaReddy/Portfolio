@@ -843,6 +843,11 @@ button {
   line-height: 1;
   margin-bottom: 0.25rem;
 }
+.stat-value--text {
+  font-size: clamp(1.05rem, 1.45vw, 1.25rem);
+  line-height: 1.22;
+  padding: 0.2rem 0 0.15rem 0;
+}
 .stat-label {
   font-size: 0.85rem;
   font-weight: 600;

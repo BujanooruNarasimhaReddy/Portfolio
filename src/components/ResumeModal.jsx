@@ -194,7 +194,7 @@ export function ResumeModal({ isOpen, onClose, showToast }) {
                     </div>
                     <div className="cv-exp-pill">
                       <span className="cv-exp-pill-dot"></span>
-                      <span>{dynamicExperience.compactLabel.toUpperCase()} EXPERIENCE</span>
+                      <span>{dynamicExperience.fullLabel.toUpperCase()} EXPERIENCE</span>
                     </div>
                   </div>
                   <div className="cv-contact-line">

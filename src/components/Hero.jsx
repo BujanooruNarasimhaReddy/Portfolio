@@ -41,7 +41,7 @@ export function Hero({ onOpenResume, showToast }) {
           <div className="hero-badge animate-fade-in">
             <span className="pulsing-dot"></span>
             <span className="badge-text">
-              Available for Frontend Roles • {dynamicExperience.compactLabel} Exp (Since Mar 2024)
+              Available for Frontend Roles • {dynamicExperience.fullLabel} Experience (Since March 20, 2024)
             </span>
           </div>
 
@@ -158,7 +158,7 @@ export function Hero({ onOpenResume, showToast }) {
           <div className="hero-stats-grid">
             {stats.map((stat, idx) => (
               <div key={idx} className="stat-card">
-                <div className="stat-value gradient-text">{stat.value}</div>
+                <div className={`stat-value gradient-text ${stat.isLongText ? 'stat-value--text' : ''}`}>{stat.value}</div>
                 <div className="stat-label">{stat.label}</div>
                 <div className="stat-sub">{stat.sub}</div>
               </div>

@@ -21,17 +21,15 @@ def get_dynamic_exp():
     total_months = max(0, total_months)
     years, months = divmod(total_months, 12)
     parts = []
-    compact_parts = []
     if years:
         parts.append(f"{years} Year{'s' if years != 1 else ''}")
-        compact_parts.append(f"{years} Yr{'s' if years != 1 else ''}")
     if months:
         parts.append(f"{months} Month{'s' if months != 1 else ''}")
-        compact_parts.append(f"{months} Mo{'s' if months != 1 else ''}")
-    return " ".join(parts) or "0 Months", (" ".join(compact_parts) or "0 Mos").upper()
+    full_label = " ".join(parts) or "0 Months"
+    return full_label, full_label.upper()
 
 
-EXP_FULL, EXP_COMPACT_UPPER = get_dynamic_exp()
+EXP_FULL, EXP_FULL_UPPER = get_dynamic_exp()
 
 HTML_CONTENT = f"""<!DOCTYPE html>
 <html lang="en">
@@ -400,7 +398,7 @@ HTML_CONTENT = f"""<!DOCTYPE html>
           </div>
           <div class="exp-badge">
             <span class="exp-dot"></span>
-            <span>{EXP_COMPACT_UPPER} EXPERIENCE</span>
+            <span>{EXP_FULL_UPPER} EXPERIENCE</span>
           </div>
         </div>
         <div class="contact-line">
