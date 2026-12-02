@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import base64
+from datetime import date
 import os
 import shutil
 import subprocess
@@ -9,6 +10,28 @@ AVATAR_PATH = os.path.join(BASE_DIR, "public", "avatar.jpg")
 
 with open(AVATAR_PATH, "rb") as img_f:
     AVATAR_B64 = base64.b64encode(img_f.read()).decode("ascii")
+
+
+def get_dynamic_exp():
+    start = date(2024, 3, 20)
+    today = date.today()
+    total_months = (today.year - start.year) * 12 + (today.month - start.month)
+    if today.day < start.day:
+        total_months -= 1
+    total_months = max(0, total_months)
+    years, months = divmod(total_months, 12)
+    parts = []
+    compact_parts = []
+    if years:
+        parts.append(f"{years} Year{'s' if years != 1 else ''}")
+        compact_parts.append(f"{years} Yr{'s' if years != 1 else ''}")
+    if months:
+        parts.append(f"{months} Month{'s' if months != 1 else ''}")
+        compact_parts.append(f"{months} Mo{'s' if months != 1 else ''}")
+    return " ".join(parts) or "0 Months", (" ".join(compact_parts) or "0 Mos").upper()
+
+
+EXP_FULL, EXP_COMPACT_UPPER = get_dynamic_exp()
 
 HTML_CONTENT = f"""<!DOCTYPE html>
 <html lang="en">
@@ -368,12 +391,12 @@ HTML_CONTENT = f"""<!DOCTYPE html>
       <div class="header-main">
         <div class="header-top">
           <div>
-            <div class="name">NARASIMHA REDDY</div>
+            <div class="name">BUJANOORU NARASIMHA REDDY</div>
             <div class="role">Frontend Developer (React.js)</div>
           </div>
           <div class="exp-badge">
             <span class="exp-dot"></span>
-            <span>3 YEARS EXPERIENCE</span>
+            <span>{EXP_COMPACT_UPPER} EXPERIENCE</span>
           </div>
         </div>
         <div class="contact-line">
@@ -381,7 +404,9 @@ HTML_CONTENT = f"""<!DOCTYPE html>
           <span class="contact-sep">|</span>
           <strong>Email:</strong> <a href="mailto:reddynarasimha164@gmail.com">reddynarasimha164@gmail.com</a>
           <span class="contact-sep">|</span>
-          <strong>Location:</strong> Hyderabad
+          <strong>Location:</strong> Hyderabad, Telangana, India
+          <span class="contact-sep">|</span>
+          <a href="https://www.linkedin.com/in/bujanooru-narasimha">LinkedIn</a> • <a href="https://github.com/BujanooruNarasimhaReddy/">GitHub</a>
         </div>
       </div>
     </div>
@@ -391,7 +416,7 @@ HTML_CONTENT = f"""<!DOCTYPE html>
       <span class="section-title">PROFESSIONAL SUMMARY</span>
     </div>
     <div class="summary-card">
-      <strong>Frontend Developer (React.js)</strong> with <strong>3 years of experience</strong> building responsive, mission-critical enterprise web applications using React.js and modern JavaScript (ES6+). Proven expertise in translating UI/UX wireframes into reusable component architectures, integrating RESTful APIs with role-based JWT security, and engineering client-side Excel (SheetJS) &amp; PDF (jsPDF) reporting engines for large-scale BSNL telecom portals. Seeking a challenging frontend role to deliver high-impact user experiences while growing toward senior-level responsibilities.
+      <strong>Frontend Developer (React.js)</strong> with <strong>{EXP_FULL} of experience</strong> (since March 20, 2024) building responsive, mission-critical enterprise web applications using React.js and modern JavaScript (ES6+). Proven expertise in translating UI/UX wireframes into reusable component architectures, integrating RESTful APIs with role-based JWT security, and engineering client-side Excel (SheetJS) &amp; PDF (jsPDF) reporting engines for large-scale BSNL telecom portals. Seeking a challenging frontend role to deliver high-impact user experiences while growing toward senior-level responsibilities.
     </div>
 
     <div class="section-bar">
@@ -440,7 +465,7 @@ HTML_CONTENT = f"""<!DOCTYPE html>
     </div>
     <div class="exp-header">
       <span class="exp-role">Frontend Developer (React) — Pyro Holdings Pvt. Ltd., Hyderabad</span>
-      <span class="exp-period">20/03/2024 - Present (3 Years)</span>
+      <span class="exp-period">20/03/2024 - Present ({EXP_FULL})</span>
     </div>
     <ul class="bullet-list">
       <li>Developed and maintained responsive, user-friendly enterprise web applications using <strong>React.js, JavaScript (ES6+), HTML5, and CSS3</strong>.</li>
@@ -544,12 +569,12 @@ HTML_CONTENT = f"""<!DOCTYPE html>
       <div class="edu-thead">
         <div>QUALIFICATION</div>
         <div>INSTITUTION &amp; LOCATION</div>
-        <div>PASSED OUT</div>
+        <div>YEAR &amp; SCORE</div>
       </div>
       <div class="edu-row">
-        <div class="edu-qual">B.E. in Electrical &amp; Electronics Engineering</div>
-        <div>Dr. K.V. Subba Reddy College of Engineering, JNTU Anantapur – Kurnool, India</div>
-        <div>Oct 2023</div>
+        <div class="edu-qual">Bachelor of Technology (B.Tech) in Information Technology</div>
+        <div>Dr. K.V. Subba Reddy Institute of Technology, Kurnool, Andhra Pradesh, India</div>
+        <div>2018 – 2022 (66.78%)</div>
       </div>
     </div>
   </div>

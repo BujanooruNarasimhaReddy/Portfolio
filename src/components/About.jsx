@@ -2,7 +2,7 @@ import React from 'react';
 import { 
   Shield, Layers, Zap, Cpu, Download, ArrowUpRight, FileText 
 } from 'lucide-react';
-import { personalInfo } from '../data/portfolioData';
+import { personalInfo, dynamicExperience } from '../data/portfolioData';
 
 export function About({ onOpenResume }) {
   const pillars = [
@@ -33,7 +33,7 @@ export function About({ onOpenResume }) {
       <div className="container">
         <div className="section-header text-center">
           <span className="section-eyebrow">PROFESSIONAL PROFILE</span>
-          <h2 className="section-title">About Narasimha Reddy</h2>
+          <h2 className="section-title">About {personalInfo.fullName}</h2>
           <div className="section-divider"></div>
           <p className="section-subtitle">
             Frontend developer dedicated to crafting intuitive, resilient, and enterprise-ready web applications.
@@ -48,9 +48,9 @@ export function About({ onOpenResume }) {
             </h3>
 
             <p className="about-text">
-              I am a dedicated Frontend Developer with <strong>3 years of experience</strong> at 
-              <strong> Pyro Holdings Pvt. Ltd.</strong> (Hyderabad), where I focus on architecting and delivering 
-              mission-critical enterprise web applications for major telecom providers such as BSNL.
+              I am a dedicated Frontend Developer with <strong>{dynamicExperience.fullLabel} of experience</strong>{' '}
+              (started March 20, 2024) at <strong>{personalInfo.company}</strong> (Hyderabad), where I focus on
+              architecting and delivering mission-critical enterprise web applications for major telecom providers such as BSNL.
             </p>
 
             <p className="about-text">
@@ -69,8 +69,8 @@ export function About({ onOpenResume }) {
             {/* Quick Specs Grid */}
             <div className="about-specs-grid">
               <div className="spec-item">
-                <span className="spec-label">Experience:</span>
-                <span className="spec-value">3 Years</span>
+                <span className="spec-label">Experience (Since 20/03/2024):</span>
+                <span className="spec-value">{dynamicExperience.fullLabel}</span>
               </div>
               <div className="spec-item">
                 <span className="spec-label">Current Role:</span>

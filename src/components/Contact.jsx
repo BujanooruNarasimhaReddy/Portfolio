@@ -1,5 +1,18 @@
 import React, { useState } from 'react';
-import { Mail, Phone, MapPin, Copy, Check, Send, MessageSquare, Globe, ExternalLink, FileText, Download } from 'lucide-react';
+import {
+  Mail,
+  Phone,
+  MapPin,
+  Copy,
+  Check,
+  Send,
+  MessageSquare,
+  Globe,
+  ExternalLink,
+  FileText,
+  Download
+} from 'lucide-react';
+import { LinkedinIcon, GithubIcon } from './BrandIcons';
 import { personalInfo } from '../data/portfolioData';
 
 export function Contact({ showToast }) {
@@ -129,11 +142,50 @@ export function Contact({ showToast }) {
       <div className="container">
         <div className="section-header text-center">
           <span className="section-eyebrow">GET IN TOUCH</span>
-          <h2 className="section-title">Let's Connect & Build Together</h2>
+          <h2 className="section-title">Let's Connect &amp; Build</h2>
           <div className="section-divider"></div>
           <p className="section-subtitle">
-            Looking for a skilled React.js frontend engineer for your team? Let's discuss how I can add immediate value.
+            Actively exploring opportunities as a Frontend Developer (React.js) or Full-Stack React &amp; Java Developer. Open to relocation across India.
           </p>
+
+          <div className="contact-quick-pills">
+            <button
+              type="button"
+              onClick={() => handleCopy(personalInfo.email, 'email')}
+              className="btn btn-primary btn-sm d-flex align-center gap-2"
+            >
+              {copiedType === 'email' ? <Check size={15} /> : <Copy size={15} />}
+              <span>{copiedType === 'email' ? 'Email Copied!' : 'Copy Email Address'}</span>
+            </button>
+
+            <a
+              href={`tel:${personalInfo.phone}`}
+              className="btn btn-outline btn-sm d-flex align-center gap-2"
+            >
+              <Phone size={15} className="text-accent" />
+              <span>{personalInfo.phone}</span>
+            </a>
+
+            <a
+              href={personalInfo.socials.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-outline btn-sm d-flex align-center gap-2"
+            >
+              <LinkedinIcon size={15} className="text-accent" />
+              <span>LinkedIn Profile</span>
+            </a>
+
+            <a
+              href={personalInfo.socials.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-outline btn-sm d-flex align-center gap-2"
+            >
+              <GithubIcon size={15} className="text-accent" />
+              <span>GitHub Profile</span>
+            </a>
+          </div>
         </div>
 
         <div className="contact-grid">
@@ -195,8 +247,46 @@ export function Contact({ showToast }) {
                 <div className="contact-details">
                   <span className="contact-label">Location</span>
                   <span className="contact-text">
-                    {personalInfo.location}
+                    {personalInfo.location} • {personalInfo.relocation}
                   </span>
+                </div>
+              </div>
+
+              {/* LinkedIn Card */}
+              <div className="contact-card">
+                <div className="contact-icon-box">
+                  <LinkedinIcon size={22} className="text-accent" />
+                </div>
+                <div className="contact-details">
+                  <span className="contact-label">LinkedIn Profile</span>
+                  <a
+                    href={personalInfo.socials.linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="contact-link d-flex align-center gap-1"
+                  >
+                    <span>linkedin.com/in/bujanooru-narasimha</span>
+                    <ExternalLink size={13} />
+                  </a>
+                </div>
+              </div>
+
+              {/* GitHub Card */}
+              <div className="contact-card">
+                <div className="contact-icon-box">
+                  <GithubIcon size={22} className="text-accent" />
+                </div>
+                <div className="contact-details">
+                  <span className="contact-label">GitHub Profile</span>
+                  <a
+                    href={personalInfo.socials.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="contact-link d-flex align-center gap-1"
+                  >
+                    <span>github.com/BujanooruNarasimhaReddy</span>
+                    <ExternalLink size={13} />
+                  </a>
                 </div>
               </div>
 

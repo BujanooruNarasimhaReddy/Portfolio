@@ -1,8 +1,32 @@
-import React from 'react';
-import { ArrowRight, Download, Mail, MapPin, Briefcase, Code, FileText } from 'lucide-react';
-import { personalInfo, stats } from '../data/portfolioData';
+import React, { useState } from 'react';
+import {
+  ArrowRight,
+  Download,
+  Mail,
+  MapPin,
+  Briefcase,
+  FileText,
+  Phone,
+  Copy,
+  Check
+} from 'lucide-react';
+import { LinkedinIcon, GithubIcon } from './BrandIcons';
+import { personalInfo, stats, dynamicExperience } from '../data/portfolioData';
 
 export function Hero({ onOpenResume, showToast }) {
+  const [copiedEmail, setCopiedEmail] = useState(false);
+
+  const handleCopyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(personalInfo.email);
+      setCopiedEmail(true);
+      if (showToast) showToast('Email address copied to clipboard!');
+      setTimeout(() => setCopiedEmail(false), 2500);
+    } catch {
+      if (showToast) showToast('Unable to copy automatically. Please copy manually.');
+    }
+  };
+
   return (
     <section id="hero" className="hero-section">
       <div className="hero-background-effects">
@@ -16,26 +40,38 @@ export function Hero({ onOpenResume, showToast }) {
           {/* Status Badge */}
           <div className="hero-badge animate-fade-in">
             <span className="pulsing-dot"></span>
-            <span className="badge-text">Available for Frontend Roles • 3 Years Exp</span>
+            <span className="badge-text">
+              Available for Frontend Roles • {dynamicExperience.compactLabel} Exp (Since Mar 2024)
+            </span>
           </div>
 
           {/* Headline */}
           <h1 className="hero-title">
-            Hi, I'm <span className="gradient-text">{personalInfo.name}</span>
+            Hi, I'm <span className="gradient-text">{personalInfo.fullName}</span>
           </h1>
 
           <h2 className="hero-role-title">
             Frontend Developer <span className="text-accent">(React.js)</span>
           </h2>
 
+          {/* Core Tech Stack Strip */}
+          <div className="hero-stack-strip" aria-label="Core Technologies">
+            {personalInfo.coreStackPills.map((tech) => (
+              <span key={tech} className="hero-stack-item">
+                <span className="stack-dot">•</span> {tech}
+              </span>
+            ))}
+          </div>
+
           <p className="hero-description">
-            Passionate frontend engineer with <strong>3 years of experience</strong> building responsive, 
-            mission-critical enterprise web applications at <strong>{personalInfo.company}</strong>. Proven expertise 
-            in translating UI/UX wireframes into reusable React component architectures, integrating RESTful APIs 
-            with role-based JWT security, and engineering client-side Excel (SheetJS) &amp; PDF (jsPDF) reporting engines.
+            Passionate frontend engineer with <strong>{dynamicExperience.fullLabel} of experience</strong>{' '}
+            (started March 20, 2024) building responsive, mission-critical enterprise web applications at{' '}
+            <strong>{personalInfo.company}</strong>. Proven expertise in translating UI/UX wireframes into reusable
+            React component architectures, integrating RESTful APIs with role-based JWT security, and engineering
+            client-side Excel (SheetJS) &amp; PDF (jsPDF) reporting engines.
           </p>
 
-          {/* Quick Info Chips */}
+          {/* Location & Relocation Chips */}
           <div className="hero-chips">
             <div className="hero-chip">
               <Briefcase size={14} className="text-accent" />
@@ -43,12 +79,55 @@ export function Hero({ onOpenResume, showToast }) {
             </div>
             <div className="hero-chip">
               <MapPin size={14} className="text-accent" />
-              <span>{personalInfo.location}</span>
+              <span>
+                {personalInfo.location} ({personalInfo.relocation})
+              </span>
             </div>
-            <div className="hero-chip">
-              <Code size={14} className="text-accent" />
-              <span>React.js • ES6+ • REST APIs</span>
+          </div>
+
+          {/* Direct Contact & Social Bar */}
+          <div className="hero-contact-bar">
+            <div className="hero-contact-pill">
+              <Mail size={14} className="text-accent" />
+              <a href={`mailto:${personalInfo.email}`} className="hero-contact-link">
+                {personalInfo.email}
+              </a>
+              <button
+                type="button"
+                onClick={handleCopyEmail}
+                className="hero-inline-copy-btn"
+                title="Copy email address"
+                aria-label="Copy email address"
+              >
+                {copiedEmail ? <Check size={13} className="text-success" /> : <Copy size={13} />}
+                <span>{copiedEmail ? 'Copied' : 'Copy'}</span>
+              </button>
             </div>
+
+            <a href={`tel:${personalInfo.phone}`} className="hero-contact-pill hero-contact-pill--link">
+              <Phone size={14} className="text-accent" />
+              <span>{personalInfo.phone}</span>
+            </a>
+
+            <a
+              href={personalInfo.socials.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hero-contact-pill hero-contact-pill--link"
+            >
+              <LinkedinIcon size={14} className="text-accent" />
+              <span>LinkedIn</span>
+            </a>
+
+            <a
+              href={personalInfo.socials.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hero-contact-pill hero-contact-pill--link"
+            >
+              <GithubIcon size={14} className="text-accent" />
+              <span>GitHub</span>
+            </a>
           </div>
 
           {/* CTA Buttons */}
@@ -56,16 +135,16 @@ export function Hero({ onOpenResume, showToast }) {
             <a href="#projects" className="btn btn-primary btn-lg">
               Explore Projects <ArrowRight size={18} />
             </a>
-            <a 
-              href="/Narasimha_Reddy_Resume.pdf" 
-              download="Narasimha_Reddy_Resume.pdf" 
+            <a
+              href="/Narasimha_Reddy_Resume.pdf"
+              download="Narasimha_Reddy_Resume.pdf"
               className="btn btn-outline btn-lg d-flex align-center gap-2"
               onClick={() => showToast && showToast('Downloading Narasimha Reddy Resume (PDF)...')}
             >
               <Download size={18} /> Download CV (PDF)
             </a>
-            <button 
-              onClick={onOpenResume} 
+            <button
+              onClick={onOpenResume}
               className="btn btn-secondary btn-lg d-flex align-center gap-2"
             >
               <FileText size={18} /> View CV Online
@@ -93,9 +172,9 @@ export function Hero({ onOpenResume, showToast }) {
             <div className="avatar-glow-ring"></div>
             <div className="avatar-card">
               <div className="avatar-img-container">
-                <img 
-                  src="/avatar.jpg" 
-                  alt="Narasimha Reddy - Frontend Developer" 
+                <img
+                  src="/avatar.jpg"
+                  alt="Bujanooru Narasimha Reddy - Frontend Developer"
                   className="avatar-img"
                   loading="eager"
                 />
@@ -115,7 +194,7 @@ export function Hero({ onOpenResume, showToast }) {
 
               <div className="floating-chip chip-bottom-left">
                 <span className="chip-icon">📡</span>
-                <span className="chip-text">Telecom VAS & OTA</span>
+                <span className="chip-text">Telecom VAS &amp; OTA</span>
               </div>
 
               <div className="floating-chip chip-bottom-right">

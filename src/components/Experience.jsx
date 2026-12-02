@@ -1,6 +1,6 @@
 import React from 'react';
 import { Briefcase, Calendar, MapPin, CheckCircle, Terminal, ArrowRight } from 'lucide-react';
-import { experienceData } from '../data/portfolioData';
+import { experienceData, dynamicExperience } from '../data/portfolioData';
 
 export function Experience() {
   return (
@@ -11,7 +11,7 @@ export function Experience() {
           <h2 className="section-title">Work Experience</h2>
           <div className="section-divider"></div>
           <p className="section-subtitle">
-            3 years of hands-on frontend engineering in high-throughput telecom software systems.
+            {dynamicExperience.fullLabel} of hands-on frontend engineering in high-throughput telecom software systems (since March 20, 2024).
           </p>
         </div>
 

@@ -8,7 +8,8 @@ import {
   skillCategories,
   experienceData,
   projectsData,
-  educationData
+  educationData,
+  dynamicExperience
 } from '../data/portfolioData';
 
 function BoldPrefixText({ text }) {
@@ -188,12 +189,12 @@ export function ResumeModal({ isOpen, onClose, showToast }) {
                 <div className="cv-header-info">
                   <div className="cv-header-top-row">
                     <div>
-                      <div className="cv-name">{personalInfo.name.toUpperCase()}</div>
+                      <div className="cv-name">{personalInfo.fullName.toUpperCase()}</div>
                       <div className="cv-role">{personalInfo.role}</div>
                     </div>
                     <div className="cv-exp-pill">
                       <span className="cv-exp-pill-dot"></span>
-                      <span>{personalInfo.experienceYears} YEARS EXPERIENCE</span>
+                      <span>{dynamicExperience.compactLabel.toUpperCase()} EXPERIENCE</span>
                     </div>
                   </div>
                   <div className="cv-contact-line">
@@ -205,6 +206,12 @@ export function ResumeModal({ isOpen, onClose, showToast }) {
                     </span>
                     <span className="cv-sep">|</span>
                     <span><strong>Location:</strong> {personalInfo.location}</span>
+                    <span className="cv-sep">|</span>
+                    <span>
+                      <a href={personalInfo.socials.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                      {' • '}
+                      <a href={personalInfo.socials.github} target="_blank" rel="noopener noreferrer">GitHub</a>
+                    </span>
                   </div>
                 </div>
               </div>
@@ -217,8 +224,8 @@ export function ResumeModal({ isOpen, onClose, showToast }) {
               <span className="cv-section-title">PROFESSIONAL SUMMARY</span>
             </div>
             <div className="cv-summary-card">
-              <strong>{personalInfo.role}</strong> with <strong>{personalInfo.experienceYears} years of experience</strong>{' '}
-              building responsive, mission-critical enterprise web applications using React.js and modern JavaScript (ES6+).
+              <strong>{personalInfo.role}</strong> with <strong>{dynamicExperience.fullLabel} of experience</strong>{' '}
+              (since March 20, 2024) building responsive, mission-critical enterprise web applications using React.js and modern JavaScript (ES6+).
               Proven expertise in translating UI/UX wireframes into reusable component architectures, integrating RESTful APIs
               with role-based JWT security, and engineering client-side Excel (SheetJS) &amp; PDF (jsPDF) reporting engines for
               large-scale BSNL telecom portals. Seeking a challenging frontend role to deliver high-impact user experiences while
@@ -347,12 +354,14 @@ export function ResumeModal({ isOpen, onClose, showToast }) {
               <div className="cv-edu-thead">
                 <div>QUALIFICATION</div>
                 <div>INSTITUTION &amp; LOCATION</div>
-                <div>PASSED OUT</div>
+                <div>YEAR &amp; SCORE</div>
               </div>
               <div className="cv-edu-tbody-row">
                 <div className="cv-edu-qual">{primaryEdu.degree}</div>
                 <div className="cv-edu-inst">{primaryEdu.institution}</div>
-                <div className="cv-edu-year">{primaryEdu.period}</div>
+                <div className="cv-edu-year">
+                  {primaryEdu.period} ({primaryEdu.grade})
+                </div>
               </div>
             </div>
 

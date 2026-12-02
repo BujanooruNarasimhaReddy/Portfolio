@@ -1,22 +1,69 @@
+export const CAREER_START_DATE = "2024-03-20";
+
+export function getDynamicExperience(startDateStr = CAREER_START_DATE, referenceDate = new Date()) {
+  const [year, month, day] = startDateStr.split("-").map(Number);
+  const start = new Date(year, month - 1, day);
+  let totalMonths =
+    (referenceDate.getFullYear() - start.getFullYear()) * 12 +
+    (referenceDate.getMonth() - start.getMonth());
+  if (referenceDate.getDate() < start.getDate()) {
+    totalMonths -= 1;
+  }
+  totalMonths = Math.max(0, totalMonths);
+
+  const years = Math.floor(totalMonths / 12);
+  const months = totalMonths % 12;
+
+  const yearPart = years > 0 ? `${years} Year${years !== 1 ? "s" : ""}` : "";
+  const monthPart = months > 0 ? `${months} Month${months !== 1 ? "s" : ""}` : "";
+  const fullLabel = [yearPart, monthPart].filter(Boolean).join(" ") || "0 Months";
+
+  const shortYear = years > 0 ? `${years} Yr${years !== 1 ? "s" : ""}` : "";
+  const shortMonth = months > 0 ? `${months} Mo${months !== 1 ? "s" : ""}` : "";
+  const compactLabel = [shortYear, shortMonth].filter(Boolean).join(" ") || "0 Mos";
+
+  const decimalYears = (totalMonths / 12).toFixed(1);
+
+  return {
+    startDate: startDateStr,
+    startDateFormatted: "20/03/2024",
+    period: "20/03/2024 - Present",
+    totalMonths,
+    years,
+    months,
+    fullLabel,
+    compactLabel,
+    decimalYears,
+    decimalPlus: `${decimalYears}+`
+  };
+}
+
+export const dynamicExperience = getDynamicExperience();
+
 export const personalInfo = {
+  fullName: "Bujanooru Narasimha Reddy",
   name: "Narasimha Reddy",
   role: "Frontend Developer (React.js)",
-  experienceYears: "3",
+  experienceYears: dynamicExperience.compactLabel,
+  experienceFull: dynamicExperience.fullLabel,
+  careerStartDate: CAREER_START_DATE,
   email: "reddynarasimha164@gmail.com",
   phone: "+91 8247804969",
-  location: "Hyderabad",
+  location: "Hyderabad, Telangana, India",
+  relocation: "Open to Relocate (Hyderabad, Bengaluru, Chennai, Mumbai)",
   pincode: "518468",
   company: "Pyro Holdings Pvt. Ltd.",
-  companyLocation: "Hyderabad",
+  companyLocation: "Hyderabad, Telangana, India",
   portfolioUrl: "https://narasimhareddy-portfolio.netlify.app",
   resumeUrl: "/Narasimha_Reddy_Resume.pdf",
   resumeDoc: "/B_Narasimha_Reddy_Resume.pdf",
   avatarUrl: "/avatar.jpg",
+  coreStackPills: ["React.js", "JavaScript (ES6+)", "REST APIs", "Spring Boot", "Core Java"],
   summary:
-    "Frontend Developer (React.js) with 3 years of experience building responsive, mission-critical enterprise web applications using React.js and modern JavaScript (ES6+). Proven expertise in translating UI/UX wireframes into reusable component architectures, integrating RESTful APIs with role-based JWT security, and engineering client-side Excel (SheetJS) & PDF (jsPDF) reporting engines for large-scale BSNL telecom portals. Seeking a challenging frontend role to deliver high-impact user experiences while growing toward senior-level responsibilities.",
+    `Frontend Developer (React.js) with ${dynamicExperience.fullLabel} of experience (since March 20, 2024) building responsive, mission-critical enterprise web applications using React.js and modern JavaScript (ES6+). Proven expertise in translating UI/UX wireframes into reusable component architectures, integrating RESTful APIs with role-based JWT security, and engineering client-side Excel (SheetJS) & PDF (jsPDF) reporting engines for large-scale BSNL telecom portals. Seeking a challenging frontend role to deliver high-impact user experiences while growing toward senior-level responsibilities.`,
   socials: {
-    github: "https://github.com",
-    linkedin: "https://linkedin.com",
+    github: "https://github.com/BujanooruNarasimhaReddy/",
+    linkedin: "https://www.linkedin.com/in/bujanooru-narasimha",
     portfolio: "https://narasimhareddy-portfolio.netlify.app",
     email: "mailto:reddynarasimha164@gmail.com",
     phone: "tel:+918247804969"
@@ -24,7 +71,7 @@ export const personalInfo = {
 };
 
 export const stats = [
-  { label: "Years Experience", value: "3+", sub: "React.js & Modern Frontend" },
+  { label: "Experience (Since Mar 2024)", value: dynamicExperience.compactLabel, sub: "React.js & Modern Frontend" },
   { label: "Telecom Enterprise Projects", value: "4", sub: "BSNL & Pyro Holdings Pvt. Ltd." },
   { label: "Screens & Modules Built", value: "85+", sub: "NOC, VAS, CYMN & SCM Portals" },
   { label: "Scale & Performance", value: "54M+", sub: "Devices & Pan-India Circles" }
@@ -82,12 +129,12 @@ export const experienceData = [
     id: "pyro-holdings",
     role: "Frontend Developer (React)",
     company: "Pyro Holdings Pvt. Ltd.",
-    location: "Hyderabad",
-    period: "20/03/2024 - Present",
+    location: "Hyderabad, Telangana, India",
+    period: dynamicExperience.period,
     type: "Full-Time",
-    duration: "3 Years",
+    duration: dynamicExperience.fullLabel,
     summary:
-      "Spearheading frontend development for major enterprise telecom portals for BSNL and Pyro Holdings Pvt. Ltd. Architecting modular React component systems, integrating JWT-authenticated RESTful APIs and RBAC workflows, and engineering real-time dashboards with client-side Excel/PDF export engines.",
+      `Spearheading frontend development (${dynamicExperience.fullLabel}, started March 20, 2024) for major enterprise telecom portals for BSNL and Pyro Holdings Pvt. Ltd. Architecting modular React component systems, integrating JWT-authenticated RESTful APIs and RBAC workflows, and engineering real-time dashboards with client-side Excel/PDF export engines.`,
     highlights: [
       "Developed and maintained responsive, user-friendly enterprise web applications using React.js, JavaScript (ES6+), HTML5, and CSS3.",
       "Collaborated closely with backend engineering teams to integrate RESTful APIs and JWT-authenticated workflows, ensuring reliable data flow across national telecom portals.",
@@ -221,13 +268,13 @@ export const projectsData = [
 
 export const educationData = [
   {
-    degree: "B.E. in Electrical & Electronics Engineering",
-    field: "Electrical and Electronics Engineering",
-    institution: "Dr. K.V. Subba Reddy College of Engineering, JNTU Anantapur – Kurnool, India",
-    period: "Oct 2023",
-    location: "Kurnool, India",
-    grade: "Passed Out: Oct 2023",
+    degree: "Bachelor of Technology (B.Tech) in Information Technology",
+    field: "Information Technology",
+    institution: "Dr. K.V. Subba Reddy Institute of Technology, Kurnool, Andhra Pradesh, India",
+    period: "2018 – 2022",
+    location: "Kurnool, Andhra Pradesh, India",
+    grade: "Cumulative GPA: 66.78",
     icon: "GraduationCap",
-    details: "Bachelor of Engineering in Electrical and Electronics Engineering from JNTU Anantapur, with strong analytical, mathematical, and software engineering foundations."
+    details: "Completed Bachelor of Technology (B.Tech) in Information Technology (2018 – 2022) at Dr. K.V. Subba Reddy Institute of Technology, Kurnool, Andhra Pradesh, India with a cumulative GPA of 66.78."
   }
 ];

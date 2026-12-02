@@ -28,7 +28,7 @@ export function Education() {
           </p>
         </div>
 
-        <div className="education-grid">
+        <div className={`education-grid ${educationData.length === 1 ? 'education-grid--single' : ''}`}>
           {educationData.map((edu, idx) => (
             <div key={idx} className="edu-card animate-card">
               <div className="edu-card-top">

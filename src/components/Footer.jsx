@@ -1,6 +1,7 @@
 import React from 'react';
 import { ArrowUp, Mail, Phone, MapPin } from 'lucide-react';
-import { personalInfo } from '../data/portfolioData';
+import { LinkedinIcon, GithubIcon } from './BrandIcons';
+import { personalInfo, dynamicExperience } from '../data/portfolioData';
 
 export function Footer() {
   const scrollToTop = () => {
@@ -22,7 +23,7 @@ export function Footer() {
               </div>
             </div>
             <p className="footer-bio">
-              Frontend Developer (React.js) with 3 years of experience building mission-critical enterprise web applications, REST APIs, and scalable BSNL telecom portals.
+              Frontend Developer (React.js) with {dynamicExperience.fullLabel} of experience (since March 20, 2024) building mission-critical enterprise web applications, REST APIs, and scalable BSNL telecom portals.
             </p>
           </div>
 
@@ -53,6 +54,18 @@ export function Footer() {
               <li>
                 <MapPin size={14} className="text-accent" />
                 <span>{personalInfo.location}</span>
+              </li>
+              <li>
+                <LinkedinIcon size={14} className="text-accent" />
+                <a href={personalInfo.socials.linkedin} target="_blank" rel="noopener noreferrer">
+                  LinkedIn Profile
+                </a>
+              </li>
+              <li>
+                <GithubIcon size={14} className="text-accent" />
+                <a href={personalInfo.socials.github} target="_blank" rel="noopener noreferrer">
+                  GitHub Profile
+                </a>
               </li>
             </ul>
           </div>

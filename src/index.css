@@ -743,6 +743,81 @@ button {
   flex-shrink: 0;
 }
 
+.hero-stack-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+.hero-stack-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+.stack-dot {
+  color: var(--accent);
+  font-weight: 800;
+}
+
+.hero-contact-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 1.75rem;
+}
+.hero-contact-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  padding: 0.38rem 0.75rem;
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  color: var(--text-primary);
+  transition: all var(--transition-fast);
+}
+.hero-contact-pill--link:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  transform: translateY(-1px);
+}
+.hero-contact-link {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+.hero-contact-link:hover {
+  color: var(--accent);
+}
+.hero-inline-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-full);
+  background: rgba(56, 189, 248, 0.12);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+.hero-inline-copy-btn:hover {
+  background: rgba(56, 189, 248, 0.22);
+}
+
+.contact-quick-pills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+  margin-top: 1.5rem;
+}
+
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
@@ -1533,6 +1608,10 @@ button {
   gap: 1.5rem;
   max-width: 1100px;
   margin: 0 auto;
+}
+.education-grid--single {
+  grid-template-columns: minmax(0, 680px);
+  justify-content: center;
 }
 
 .edu-card {
@@ -3235,7 +3314,9 @@ button {
     margin-left: auto;
     margin-right: auto;
   }
-  .hero-chips {
+  .hero-chips,
+  .hero-stack-strip,
+  .hero-contact-bar {
     justify-content: center;
   }
   .hero-actions {
@@ -3260,6 +3341,9 @@ button {
 
   .education-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+  .education-grid--single {
+    grid-template-columns: minmax(0, 680px);
   }
 
   .contact-grid {
