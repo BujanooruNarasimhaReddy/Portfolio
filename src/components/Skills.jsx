@@ -41,24 +41,15 @@ export function Skills() {
             >
               All Skills ({allSkills.length})
             </button>
-            <button 
-              className={`skills-tab-btn ${activeTab === 'frontend' ? 'active' : ''}`}
-              onClick={() => setActiveTab('frontend')}
-            >
-              Frontend
-            </button>
-            <button 
-              className={`skills-tab-btn ${activeTab === 'backend' ? 'active' : ''}`}
-              onClick={() => setActiveTab('backend')}
-            >
-              Backend & Java
-            </button>
-            <button 
-              className={`skills-tab-btn ${activeTab === 'tools' ? 'active' : ''}`}
-              onClick={() => setActiveTab('tools')}
-            >
-              Tools & Telecom
-            </button>
+            {skillCategories.map((cat) => (
+              <button
+                key={cat.id}
+                className={`skills-tab-btn ${activeTab === cat.id ? 'active' : ''}`}
+                onClick={() => setActiveTab(cat.id)}
+              >
+                {cat.title}
+              </button>
+            ))}
           </div>
 
           <div className="skills-search-wrapper">
@@ -127,23 +118,21 @@ export function Skills() {
             <span>Core Ecosystem & Keyword Highlights</span>
           </div>
           <div className="tech-cloud-pills">
-            <span className="tech-pill highlight">React.js</span>
+            <span className="tech-pill highlight">React.js (18 / 19)</span>
             <span className="tech-pill highlight">JavaScript (ES6+)</span>
-            <span className="tech-pill">HTML5</span>
-            <span className="tech-pill">CSS3 / Responsive UI</span>
-            <span className="tech-pill">Bootstrap</span>
+            <span className="tech-pill highlight">Redux &amp; TanStack Query</span>
+            <span className="tech-pill">React Hook Form</span>
+            <span className="tech-pill">Material React Table</span>
+            <span className="tech-pill">ApexCharts / Chart.js / Recharts</span>
+            <span className="tech-pill">HTML5 / CSS3 / Bootstrap 5</span>
             <span className="tech-pill">Angular.js</span>
-            <span className="tech-pill highlight">RESTful APIs</span>
-            <span className="tech-pill">Core Java (OOPS, Collections)</span>
-            <span className="tech-pill">Advanced Java (JDBC, Servlets, JSP)</span>
-            <span className="tech-pill">Spring Boot</span>
-            <span className="tech-pill">Spring STS</span>
-            <span className="tech-pill">Node.js</span>
-            <span className="tech-pill">Git / VS Code / Vite</span>
+            <span className="tech-pill highlight">RESTful APIs &amp; WebSockets</span>
+            <span className="tech-pill">Core &amp; Advanced Java</span>
+            <span className="tech-pill">Spring Boot / Spring STS</span>
+            <span className="tech-pill">Node.js &amp; MySQL</span>
             <span className="tech-pill highlight">JWT &amp; RBAC Security</span>
             <span className="tech-pill">jsPDF &amp; SheetJS (XLSX)</span>
-            <span className="tech-pill highlight">Telecom OTA &amp; USIM Protocols</span>
-            <span className="tech-pill">Docker &amp; Nginx</span>
+            <span className="tech-pill">Docker / Nginx / Jenkins / Kubernetes</span>
           </div>
         </div>
       </div>

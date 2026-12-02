@@ -22,8 +22,8 @@ export function getDynamicExperience(startDateStr = CAREER_START_DATE, reference
 
   return {
     startDate: startDateStr,
-    startDateFormatted: "20/03/2024",
-    period: "20/03/2024 - Present",
+    startDateFormatted: "Mar 2024",
+    period: "Mar 2024 – Present",
     totalMonths,
     years,
     months,
@@ -54,9 +54,9 @@ export const personalInfo = {
   resumeUrl: "/Narasimha_Reddy_Resume.pdf",
   resumeDoc: "/B_Narasimha_Reddy_Resume.pdf",
   avatarUrl: "/avatar.jpg",
-  coreStackPills: ["React.js", "JavaScript (ES6+)", "REST APIs", "Spring Boot", "Core Java"],
+  coreStackPills: ["React.js", "Redux", "TanStack Query", "JavaScript (ES6+)", "REST APIs", "Spring Boot", "Core Java"],
   summary:
-    `Frontend Developer (React.js) with ${dynamicExperience.fullLabel} of experience (since March 20, 2024) building responsive, mission-critical enterprise web applications using React.js and modern JavaScript (ES6+). Proven expertise in translating UI/UX wireframes into reusable component architectures, integrating RESTful APIs with role-based JWT security, and engineering client-side Excel (SheetJS) & PDF (jsPDF) reporting engines for large-scale BSNL telecom portals. Seeking a challenging frontend role to deliver high-impact user experiences while growing toward senior-level responsibilities.`,
+    `Frontend Developer (React.js) with ${dynamicExperience.fullLabel} of experience (Mar 2024 – Present) architecting responsive, mission-critical enterprise web applications using React.js, JavaScript (ES6+), Redux, and TanStack Query. Proven expertise in translating UI/UX wireframes into reusable component systems, integrating JWT-authenticated RESTful APIs with granular Role-Based Access Control (RBAC), and building client-side Excel (SheetJS) & PDF (jsPDF) reporting engines across 85+ production screens serving 54.8M+ devices and 23+ Pan-India telecom circles.`,
   socials: {
     github: "https://github.com/BujanooruNarasimhaReddy/",
     linkedin: "https://www.linkedin.com/in/bujanooru-narasimha",
@@ -76,46 +76,63 @@ export const stats = [
 export const skillCategories = [
   {
     id: "frontend",
-    title: "Frontend",
+    title: "Frontend & UI",
     icon: "Code",
     description: "Core expertise in crafting reactive, high-speed, accessible user interfaces.",
     skills: [
-      { name: "React.js", level: 95, tag: "Primary", detail: "Hooks, Context, Functional Components, Custom Hooks, Virtual DOM optimization" },
+      { name: "React.js (18 / 19)", level: 95, tag: "Primary", detail: "Hooks, Context API, Custom Hooks, Code Splitting, Lazy Loading, Virtual DOM optimization" },
       { name: "JavaScript (ES6+)", level: 92, tag: "Primary", detail: "Async/Await, Promises, Closures, DOM manipulation, Array/Object methods" },
-      { name: "React Router", level: 92, tag: "Primary", detail: "Dynamic routing, Nested routes, Protected routes, Role-based navigation" },
+      { name: "React Router (v6 / v7)", level: 92, tag: "Primary", detail: "Dynamic routing, Nested routes, Protected routes, Role-based navigation" },
       { name: "HTML5", level: 95, tag: "Core", detail: "Semantic markup, Accessibility (a11y), Canvas CAPTCHA, Forms" },
       { name: "CSS3", level: 92, tag: "Core", detail: "Flexbox, Grid, Animations, Responsive Design, CSS Variables, Light/Dark themes" },
-      { name: "Bootstrap", level: 90, tag: "Framework", detail: "Bootstrap 5 responsive layouts, Grid system, Component styling" },
-      { name: "Angular.js", level: 78, tag: "Framework", detail: "MVC architecture, Two-way binding, Directives, Dependency injection" }
+      { name: "Bootstrap 5", level: 90, tag: "Framework", detail: "Responsive layouts, Grid system, Enterprise dashboard styling" },
+      { name: "Angular.js", level: 78, tag: "Framework", detail: "MVC architecture, Two-way binding, Directives, Dependency injection" },
+      { name: "Responsive Web Design", level: 95, tag: "Practice", detail: "Mobile-first development, Cross-browser compatibility, Fluid viewports" }
+    ]
+  },
+  {
+    id: "state-viz",
+    title: "State, Forms & Data Viz",
+    icon: "Layers",
+    description: "Enterprise state management, form validation, and high-density charting libraries.",
+    skills: [
+      { name: "Redux", level: 88, tag: "State", detail: "Centralized state management, Slices, Async thunks across ~85 enterprise screens" },
+      { name: "TanStack Query", level: 88, tag: "Data", detail: "Server-state caching, Background refetching, Paginated & filtered API queries" },
+      { name: "Context API & Custom Hooks", level: 92, tag: "State", detail: "Reusable stateful logic, Auth/Theme providers, Role-scoped state" },
+      { name: "React Hook Form", level: 88, tag: "Forms", detail: "Schema validation, Multi-step workflows, Performant uncontrolled forms" },
+      { name: "Material React Table", level: 86, tag: "UI", detail: "Server-side pagination, Sorting, Filtering, High-volume enterprise grids" },
+      { name: "ApexCharts / Chart.js / Recharts", level: 88, tag: "Charts", detail: "Real-time telecom telemetry dashboards and executive chart exports" }
     ]
   },
   {
     id: "backend",
-    title: "Backend (Java) & Runtime",
+    title: "Backend (Java) & Databases",
     icon: "Server",
-    description: "Solid foundational knowledge in Java ecosystem, Spring Boot, and Node.js runtime.",
+    description: "Solid foundational knowledge in Java ecosystem, Spring Boot, MySQL, and Node.js runtime.",
     skills: [
       { name: "Core Java (OOPS, Collections, Exception Handling)", level: 86, tag: "Language", detail: "OOPs Principles, Collections Framework, Exception Handling, Multithreading basics" },
       { name: "Advanced Java (JDBC, Servlets, JSP)", level: 80, tag: "Backend", detail: "JDBC, Servlets, JSP, Database Connectivity, MVC design pattern" },
       { name: "Spring Boot", level: 80, tag: "Framework", detail: "RESTful microservices, Dependency injection, Spring Web & JPA integration" },
       { name: "Spring STS", level: 78, tag: "IDE", detail: "Spring Tool Suite project scaffolding, debugging, and service orchestration" },
-      { name: "Node.js", level: 78, tag: "Runtime", detail: "Event loop, npm ecosystem, Express API fundamentals, Multi-stage Docker builds" }
+      { name: "Node.js", level: 78, tag: "Runtime", detail: "Event loop, npm ecosystem, Express API fundamentals, Multi-stage Docker builds" },
+      { name: "MySQL", level: 80, tag: "Database", detail: "Relational queries, Telecom master-data integration, DC/DR DB telemetry" },
+      { name: "RESTful APIs", level: 95, tag: "Architecture", detail: "Axios & Fetch integration, Error handling, Payload serialization, /proxy/* routing" }
     ]
   },
   {
     id: "tools",
-    title: "Tools, Security & Export",
+    title: "Security, Export & DevOps",
     icon: "Wrench",
-    description: "Modern development workflows, security, build tooling, and document export engines.",
+    description: "Security workflows, real-time sockets, document export engines, and CI/CD deployment.",
     skills: [
+      { name: "JWT & RBAC", level: 90, tag: "Security", detail: "Token authentication, Activity-aware refresh, Role-based access control, 2FA OTP" },
+      { name: "WebSockets (StompJS / SockJS)", level: 84, tag: "Realtime", detail: "Live telemetry streams, Real-time pod logs and commission status updates" },
+      { name: "SheetJS (XLSX)", level: 90, tag: "Export", detail: "High-volume tabular Excel export, CSV/Excel schema validation & parsing" },
+      { name: "jsPDF (AutoTable)", level: 88, tag: "Export", detail: "Executive PDF generation, Canvas charts, Circle-wise reports" },
+      { name: "Docker & Nginx", level: 82, tag: "DevOps", detail: "Multi-stage Node/Nginx containers, SPA fallback routing, Runtime config.json" },
+      { name: "Jenkins CI/CD & Kubernetes", level: 78, tag: "DevOps", detail: "CI/CD pipelines, Helm deployments, Pod monitoring & rolling restarts" },
       { name: "Git", level: 90, tag: "Tools", detail: "Branching strategies, Merge requests, Version tracking, Collaborative workflows" },
-      { name: "VS Code", level: 94, tag: "Tools", detail: "Extensions, ESLint/Oxlint debugging, React developer productivity" },
-      { name: "Vite", level: 92, tag: "Build", detail: "Fast HMR bundling, Production optimization, Environment & proxy configuration" },
-      { name: "REST APIs", level: 95, tag: "Architecture", detail: "API integration, Error handling, Payload serialization, Axios & Fetch" },
-      { name: "JWT & RBAC", level: 90, tag: "Security", detail: "Token authentication, Activity-aware refresh, Role-based access control" },
-      { name: "jsPDF", level: 88, tag: "Export", detail: "Executive PDF generation, AutoTable, Canvas charts, Circle-wise reports" },
-      { name: "SheetJS (XLSX)", level: 90, tag: "Export", detail: "High-volume tabular Excel export, schema validation & parsing" },
-      { name: "Responsive Web Design", level: 95, tag: "Practice", detail: "Mobile-first development, Cross-browser compatibility, Fluid viewports" }
+      { name: "Vite & VS Code", level: 93, tag: "Tools", detail: "Fast HMR bundling, Production optimization, ESLint/Oxlint debugging" }
     ]
   }
 ];
@@ -130,24 +147,25 @@ export const experienceData = [
     type: "Full-Time",
     duration: dynamicExperience.fullLabel,
     summary:
-      `Spearheading frontend development (${dynamicExperience.fullLabel}, started March 20, 2024) for major enterprise telecom portals for BSNL and Pyro Holdings Pvt. Ltd. Architecting modular React component systems, integrating JWT-authenticated RESTful APIs and RBAC workflows, and engineering real-time dashboards with client-side Excel/PDF export engines.`,
+      `Spearheading frontend architecture (${dynamicExperience.fullLabel}, Mar 2024 – Present) across 4 mission-critical BSNL enterprise telecom portals spanning 85+ screens, real-time telemetry dashboards, JWT/RBAC security, and client-side Excel/PDF reporting engines.`,
     highlights: [
-      "Developed and maintained responsive, user-friendly enterprise web applications using React.js, JavaScript (ES6+), HTML5, and CSS3.",
-      "Collaborated closely with backend engineering teams to integrate RESTful APIs and JWT-authenticated workflows, ensuring reliable data flow across national telecom portals.",
-      "Translated UI/UX design wireframes into clean, modular, and reusable frontend components with real-time dashboards and client-side Excel/PDF export capabilities.",
-      "Implemented role-based access control (RBAC), multi-tier approval workflows, and bulk file upload/validation interfaces across high-volume BSNL telecom portals."
+      "Architected and shipped 4 enterprise React SPAs (45+ NOC views in PyIOTA, ~85 screens in SCM GUI, CVPS, and CYMN) using React.js, JavaScript (ES6+), HTML5, CSS3, and Bootstrap 5 across 23+ Pan-India telecom circles.",
+      "Engineered scalable state management, form validation, and real-time data pipelines using Redux, TanStack Query, React Hook Form, Axios/Fetch, and StompJS/SockJS WebSockets across 28+ RESTful API modules.",
+      "Implemented enterprise security and multi-tier approval workflows, including JWT authentication with activity-aware token refresh, 2FA/OTP verification (60s and 3-min timers), HTML5 Canvas CAPTCHA, and granular Role-Based Access Control (RBAC).",
+      "Built high-volume reporting and bulk-processing engines with SheetJS (XLSX), jsPDF-AutoTable, ApexCharts, Chart.js, and Recharts, powering 20+ Excel/PDF exports, >250 MB archive downloads, and client-side CSV/Excel schema validation.",
+      "Optimized production delivery with Vite, code splitting, lazy loading, runtime config.json externalization, Docker, Nginx, and Jenkins/Kubernetes CI/CD pipelines."
     ],
     technologies: [
       "React.js",
+      "Redux",
+      "TanStack Query",
       "JavaScript (ES6+)",
-      "HTML5",
-      "CSS3",
+      "React Router",
       "RESTful APIs",
       "JWT & RBAC",
       "SheetJS (XLSX)",
       "jsPDF",
-      "Bootstrap",
-      "Git"
+      "Docker & Nginx"
     ]
   }
 ];
@@ -269,8 +287,8 @@ export const educationData = [
     institution: "Dr. K.V. Subba Reddy Institute of Technology, Kurnool, Andhra Pradesh, India",
     period: "2018 – 2022",
     location: "Kurnool, Andhra Pradesh, India",
-    grade: "Cumulative GPA: 66.78",
+    grade: "66.78%",
     icon: "GraduationCap",
-    details: "Completed Bachelor of Technology (B.Tech) in Information Technology (2018 – 2022) at Dr. K.V. Subba Reddy Institute of Technology, Kurnool, Andhra Pradesh, India with a cumulative GPA of 66.78."
+    details: "Completed Bachelor of Technology (B.Tech) in Information Technology (2018 – 2022) at Dr. K.V. Subba Reddy Institute of Technology, Kurnool, Andhra Pradesh, India with 66.78% aggregate."
   }
 ];
