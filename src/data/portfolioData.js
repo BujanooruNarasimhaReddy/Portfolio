@@ -46,7 +46,7 @@ export const personalInfo = {
   email: "reddynarasimha164@gmail.com",
   phone: "+91 8247804969",
   location: "Hyderabad, Telangana, India",
-  relocation: "Open to Relocate (Hyderabad, Bengaluru, Chennai, Mumbai)",
+  relocation: "Open to Relocation: Hyderabad, Bengaluru, Chennai, Mumbai",
   pincode: "518468",
   company: "Pyro Holdings Pvt. Ltd.",
   companyLocation: "Hyderabad, Telangana, India",
@@ -56,7 +56,7 @@ export const personalInfo = {
   avatarUrl: "/avatar.jpg",
   coreStackPills: ["React.js", "Redux", "TanStack Query", "JavaScript (ES6+)", "REST APIs", "Spring Boot", "Core Java"],
   summary:
-    `Frontend Developer (React.js) with ${dynamicExperience.fullLabel} of experience (Mar 2024 – Present) architecting responsive, mission-critical enterprise web applications using React.js, JavaScript (ES6+), Redux, and TanStack Query. Proven expertise in translating UI/UX wireframes into reusable component systems, integrating JWT-authenticated RESTful APIs with granular Role-Based Access Control (RBAC), and building client-side Excel (SheetJS) & PDF (jsPDF) reporting engines across 85+ production screens serving 54.8M+ devices and 23+ Pan-India telecom circles.`,
+    `Frontend Developer (React.js) with ${dynamicExperience.fullLabel} of experience (Mar 2024 – Present) architecting responsive, mission-critical enterprise web applications using React.js, JavaScript (ES6+), Redux, and TanStack Query. Proven expertise in translating UI/UX wireframes into reusable component systems, integrating JWT-authenticated RESTful APIs with granular Role-Based Access Control (RBAC), and building client-side Excel (SheetJS) and PDF (jsPDF) reporting engines across 85+ production screens serving 54.8M+ devices and 23+ pan-India telecom circles. Open to relocation across Hyderabad, Bengaluru, Chennai, and Mumbai.`,
   socials: {
     github: "https://github.com/BujanooruNarasimhaReddy/",
     linkedin: "https://www.linkedin.com/in/bujanooru-narasimha",
@@ -147,13 +147,13 @@ export const experienceData = [
     type: "Full-Time",
     duration: dynamicExperience.fullLabel,
     summary:
-      `Spearheading frontend architecture (${dynamicExperience.fullLabel}, Mar 2024 – Present) across 4 mission-critical BSNL enterprise telecom portals spanning 85+ screens, real-time telemetry dashboards, JWT/RBAC security, and client-side Excel/PDF reporting engines.`,
+      `Spearheaded frontend architecture (${dynamicExperience.fullLabel}, Mar 2024 – Present) across 4 mission-critical BSNL enterprise telecom portals spanning 85+ screens, real-time telemetry dashboards, JWT and RBAC security, and client-side Excel and PDF reporting engines.`,
     highlights: [
-      "Architected and shipped 4 enterprise React SPAs (45+ NOC views in PyIOTA, ~85 screens in SCM GUI, CVPS, and CYMN) using React.js, JavaScript (ES6+), HTML5, CSS3, and Bootstrap 5 across 23+ Pan-India telecom circles.",
-      "Engineered scalable state management, form validation, and real-time data pipelines using Redux, TanStack Query, React Hook Form, Axios/Fetch, and StompJS/SockJS WebSockets across 28+ RESTful API modules.",
-      "Implemented enterprise security and multi-tier approval workflows, including JWT authentication with activity-aware token refresh, 2FA/OTP verification (60s and 3-min timers), HTML5 Canvas CAPTCHA, and granular Role-Based Access Control (RBAC).",
-      "Built high-volume reporting and bulk-processing engines with SheetJS (XLSX), jsPDF-AutoTable, ApexCharts, Chart.js, and Recharts, powering 20+ Excel/PDF exports, >250 MB archive downloads, and client-side CSV/Excel schema validation.",
-      "Optimized production delivery with Vite, code splitting, lazy loading, runtime config.json externalization, Docker, Nginx, and Jenkins/Kubernetes CI/CD pipelines."
+      "Architected and shipped 4 enterprise React SPAs (45+ NOC views in PyIOTA and 85+ screens across SCM GUI, CVPS, and CYMN) using React.js, JavaScript (ES6+), HTML5, CSS3, and Bootstrap 5 across 23+ pan-India telecom circles.",
+      "Engineered scalable state management, form validation, and real-time data pipelines using Redux, TanStack Query, React Hook Form, Axios, Fetch, and StompJS/SockJS WebSockets across 28+ RESTful API modules.",
+      "Implemented enterprise security and multi-tier approval workflows, including JWT authentication with activity-aware token refresh, 2FA OTP verification (60-second and 3-minute timers), HTML5 Canvas CAPTCHA, and granular Role-Based Access Control (RBAC).",
+      "Built high-volume reporting and bulk-processing engines with SheetJS (XLSX), jsPDF-AutoTable, ApexCharts, Chart.js, and Recharts, powering 20+ Excel and PDF exports, 250+ MB archive downloads, and client-side CSV and Excel schema validation.",
+      "Optimized production delivery using Vite, code splitting, lazy loading, runtime configuration externalization, Docker, Nginx, and Jenkins/Kubernetes CI/CD pipelines."
     ],
     technologies: [
       "React.js",
@@ -173,108 +173,108 @@ export const experienceData = [
 export const projectsData = [
   {
     id: "bsnl-ota",
-    title: "1. The BSNL-OTA & USIM Ecosystem Portal (PyIOTA)",
+    title: "1. BSNL OTA and USIM Ecosystem Portal (PyIOTA)",
     category: "telecom-ota",
     categoryLabel: "Telecom & OTA Platform",
-    period: "20/03/2024 - Present",
+    period: dynamicExperience.period,
     client: "Bharat Sanchar Nigam Limited (BSNL)",
     role: "Frontend Developer",
-    techStack: "React 18, Vite 5, React Router v6, ApexCharts, SheetJS, jsPDF, Docker & Apache Proxy",
+    techStack: "React 18, Vite 5, React Router v6, ApexCharts, SheetJS, jsPDF, Docker, and Apache Proxy",
     featured: true,
     bannerColor: "linear-gradient(135deg, #0ea5e9, #2563eb)",
     shortDesc:
-      "Enterprise Telecom NOC, OTA provisioning & USIM lifecycle portal built with modular layered architecture (45+ routed views, 28 API modules, Pyro 3.0 Light/Dark & Dense NOC design system).",
+      "Enterprise telecom NOC, OTA provisioning, and USIM lifecycle portal built with modular layered architecture across 45+ routed views and 28 API modules.",
     description:
-      "Enterprise Telecom NOC, OTA provisioning & USIM lifecycle portal built with modular layered architecture (45+ routed views, 28 API modules, Pyro 3.0 Light/Dark & Dense NOC design system):",
+      "Enterprise telecom NOC, OTA provisioning, and USIM lifecycle portal built with a modular layered architecture (45+ routed views, 28 API modules, and Light/Dark NOC design system).",
     deliverables: [
-      "Network Intelligence Dashboards: Real-time ApexCharts & SheetJS dashboards monitoring 54.8M+ devices (5G/4G/2G/IoT, OEM/model, circle maturity) and 5.3M+ USIM stock across 23+ Pan-India circles.",
-      "OTA & OMACP Provisioning Suite: Manual OTA Push Gateway (USIM/Non-USIM/eSIM flows, 12-digit MSISDN normalization, Tier-1 safety modals) plus Device/TAC, Group, APN/MMS, Pre/Post Messages & OMACP Campaign Uploader.",
-      "TAC Database Hub & Executive PDF Engine: Server-side paginated TAC lookup, upload history, and monthly new-arrival delta reports with client-side Executive PDF Generator (jsPDF, AutoTable & Canvas charts).",
-      "National USIM Pools & Bulk Pipelines: PIMSI/TMSISDN Pools, HLR Parameters, USIM Inventory Check, SancharAadhaar Manual Trigger, CPS/OUT bulk ingestion & SuperAdmin USIM OTA SLA latency buckets (0–5 to 60+ min).",
-      "Live Kubernetes, SS7 & Server Telemetry: NOC consoles for Kubernetes Pods (namespace filter, scaling, rolling restarts, interleaved multi-pod logs), SS7/SCTP Signalling Links, STK Connectivity, Node Status & DC/DR/MySQL health.",
-      "Enterprise Reporting, RBAC & Proxy: 20+ Excel/PDF/streaming reports (DMCB >250 MB archives, CEIR, TSD1000, Handset/Band, SA Failed, TIMSI, C-Topup, 4G/Non-4G, CCBS, TPS) with CASSO 2FA OTP (3-min timer), RBAC & /proxy/* across 7+ services."
+      "Network Intelligence Dashboards: Built real-time ApexCharts and SheetJS dashboards monitoring 54.8M+ devices (5G, 4G, 2G, IoT, OEM models, and circle maturity) and 5.3M+ USIM stock across 23+ pan-India circles.",
+      "OTA and OMACP Provisioning Suite: Developed a Manual OTA Push Gateway (USIM, non-USIM, and eSIM flows, 12-digit MSISDN normalization, and Tier-1 safety modals) plus Device, TAC, Group, APN, MMS, and OMACP Campaign upload tools.",
+      "TAC Database Hub and Executive PDF Engine: Implemented server-side paginated TAC lookup, upload history, and monthly new-arrival delta reports with a client-side Executive PDF Generator using jsPDF, AutoTable, and Canvas charts.",
+      "National USIM Pools and Bulk Pipelines: Managed PIMSI and TMSISDN pools, HLR parameters, USIM inventory checks, Sanchar Aadhaar manual triggers, CPS and OUT bulk ingestion, and OTA SLA latency tracking (0–5 to 60+ minutes).",
+      "Live Kubernetes, SS7, and Server Telemetry: Built NOC consoles for Kubernetes pods (namespace filtering, scaling, rolling restarts, and multi-pod logs), SS7 and SCTP signaling links, STK connectivity, node status, and server health.",
+      "Enterprise Reporting, RBAC, and Proxy: Delivered 20+ Excel, PDF, and streaming reports (250+ MB DMCB archives, CEIR, TSD1000, handset bands, TIMSI, C-Topup, 4G, CCBS, and TPS) with 2FA OTP (3-minute timer) and RBAC across 7+ services."
     ],
-    modulesSummaryLabel: "Implemented Modules & Reports:",
+    modulesSummaryLabel: "Implemented Modules and Reports:",
     modulesSummary:
-      "Device/USIM Dashboards, Manual OTA Push, STK/Node/Signalling/Server Health, Kubernetes Pods, Device/Group/Settings/Pre- & Post-Messages, TAC DB Hub, OMACP Uploader, PIMSI/TMSISDN/HLR, CPS/OUT Files, USIM Check & SLA Stats, CEIR, TSD1000, Handset/DMCB/SA Failed/TIMSI/C-Topup/4G/CCBS/TPS Reports, Role Permissions & User Management.",
+      "Device and USIM Dashboards, Manual OTA Push, STK/Node/Signaling/Server Health, Kubernetes Pods, Device/Group Settings, Pre- and Post-Messages, TAC DB Hub, OMACP Uploader, PIMSI/TMSISDN/HLR, CPS/OUT Files, USIM Check and SLA Stats, CEIR, TSD1000, Handset/DMCB/TIMSI/C-Topup/4G/CCBS/TPS Reports, Role Permissions, and User Management.",
     tags: ["React 18", "Vite 5", "React Router v6", "ApexCharts", "SheetJS", "jsPDF", "Docker", "RBAC"],
     demoType: "ota-simulator"
   },
   {
     id: "cvps",
-    title: "2. CVPS – Centralized VAS Provisioning System (BSNL / Pyro Holdings Pvt. Ltd.)",
+    title: "2. CVPS – Centralized VAS Provisioning System (BSNL and Pyro Holdings)",
     category: "provisioning",
     categoryLabel: "VAS Provisioning & Workflow",
-    period: "20/03/2024 - Present",
-    client: "BSNL & Vendors",
+    period: dynamicExperience.period,
+    client: "BSNL and Vendors",
     role: "Frontend Developer",
-    techStack: "React 18, React Router v6, Bootstrap 5, REST APIs, JWT, jsPDF (AutoTable), SheetJS (xlsx), Docker, Jenkins CI/CD & Kubernetes",
+    techStack: "React 18, React Router v6, Bootstrap 5, REST APIs, JWT, jsPDF-AutoTable, SheetJS, Docker, Jenkins CI/CD, and Kubernetes",
     featured: true,
     bannerColor: "linear-gradient(135deg, #8b5cf6, #6366f1)",
     shortDesc:
-      "Enterprise web portal for BSNL & Content Providers (Vendors) managing the full telecom VAS lifecycle—vendor creation, nodal validation, BSNL approval, de-subscription, user/vendor admin & analytics.",
+      "Enterprise web portal for BSNL and Content Providers managing the full telecom VAS lifecycle, nodal validation, approvals, de-subscription, and analytics.",
     description:
-      "Enterprise web portal for BSNL & Content Providers (Vendors) managing the full telecom VAS lifecycle—vendor creation, nodal validation, BSNL approval, de-subscription, user/vendor admin & analytics:",
+      "Enterprise web portal for BSNL and Content Providers (Vendors) managing the complete telecom VAS lifecycle, including vendor onboarding, nodal validation, BSNL approval, de-subscription, and analytics.",
     deliverables: [
-      "Architected Multi-Role Telecom VAS Portal: Built a React 18 SPA using React Router v6 & RBAC (ProtectedRoute, role-driven sidebar) supporting VENDORUSER, TESTMODE, BSNLADMIN, and a dedicated /Admin portal.",
-      "3-Stage Service Provisioning & Approval Pipeline: Enabled VENDORUSER creation (single form & Excel bulk upload with fallback charge tiers), TESTMODE nodal testing, and BSNLADMIN final production publishing.",
-      "User, Vendor & Permission Admin (/Admin): Built vendor onboarding & validity-renewal screens, role-aware user CRUD with real-time email/mobile validation, and a per-user page permission matrix.",
-      "OTP-Secured De-Subscription & Auth: Integrated JWT login, activity-aware token refresh, OTP-verified password recovery, and MSISDN subscriber lookup with 60s OTP verification for batch VAS de-subscription.",
-      "9 Report Dashboards & Multi-Format Exports: Built CVPS Activation Count, Daily/Summary VAS, Daily Circle Wise, Circle Summary, Error Code, CP Success/Failure & DeSubscription reports with CSV/PDF (AutoTable) & Excel exports.",
-      "Containerized CI/CD Deployment: Externalized API URLs via runtime config.json and packaged the frontend with Nginx, Docker, Jenkins pipelines, and Helm charts for Kubernetes."
+      "Multi-Role Telecom VAS Portal: Built a React 18 SPA using React Router v6 and RBAC with protected routes and role-driven navigation supporting Vendor Users, Test Mode, BSNL Admins, and a dedicated Admin portal.",
+      "Three-Stage Service Provisioning Pipeline: Enabled Vendor User creation (single forms and Excel bulk upload with fallback charge tiers), Test Mode nodal validation, and BSNL Admin production publishing.",
+      "User, Vendor, and Permission Admin: Built vendor onboarding and validity-renewal screens, role-aware user CRUD with real-time email and mobile validation, and a per-user page permission matrix.",
+      "OTP-Secured De-Subscription and Auth: Integrated JWT login, activity-aware token refresh, OTP-verified password recovery, and MSISDN subscriber lookup with 60-second OTP verification for batch de-subscription.",
+      "Nine Report Dashboards and Exports: Built CVPS Activation Count, Daily/Summary VAS, Daily Circle-Wise, Circle Summary, Error Code, CP Success/Failure, and De-subscription reports with CSV, PDF, and Excel exports.",
+      "Containerized CI/CD Deployment: Externalized API URLs via runtime configuration and packaged the frontend with Nginx, Docker, Jenkins pipelines, and Helm charts for Kubernetes."
     ],
     tags: ["React 18", "React Router v6", "Bootstrap 5", "JWT", "jsPDF (AutoTable)", "SheetJS", "Docker", "Kubernetes"],
     demoType: "cvps-workflow"
   },
   {
     id: "bsnl-cymn",
-    title: "3. BSNL CYMN (Choose Your Mobile Number) Portal — BSNL / Pyro Holdings Pvt. Ltd.",
+    title: "3. BSNL CYMN (Choose Your Mobile Number) Portal",
     category: "customer-portal",
     categoryLabel: "Franchise & Vanity Numbers",
-    period: "20/03/2024 - Present",
-    client: "BSNL / Pyro Holdings Pvt. Ltd.",
+    period: dynamicExperience.period,
+    client: "BSNL and Pyro Holdings Pvt. Ltd.",
     role: "Frontend Developer",
-    techStack: "React 19, React Router v7, JavaScript (ES6+), HTML5 Canvas, CSS3, REST APIs, Docker & Nginx",
+    techStack: "React 19, React Router v7, JavaScript (ES6+), HTML5 Canvas, CSS3, REST APIs, Docker, and Nginx",
     featured: true,
     bannerColor: "linear-gradient(135deg, #10b981, #06b6d4)",
     shortDesc:
-      "Responsive SPA enabling BSNL subscribers to authenticate via OTP, search nationwide Premium (VIP/vanity) and Non-Premium mobile numbers across circles, and reserve a number for 72 hours with an SMS PIN.",
+      "Responsive SPA enabling BSNL subscribers to authenticate via OTP, search nationwide Premium and non-Premium mobile numbers across circles, and reserve numbers for 72 hours.",
     description:
-      "Responsive SPA enabling BSNL subscribers to authenticate via OTP, search nationwide Premium (VIP/vanity) and Non-Premium mobile numbers across circles, and reserve a number for 72 hours with an SMS PIN:",
+      "Responsive SPA enabling BSNL subscribers to authenticate via OTP, search nationwide Premium (VIP/vanity) and non-Premium mobile numbers across circles, and reserve a number for 72 hours with an SMS PIN.",
     deliverables: [
-      "OTP & CAPTCHA Authentication Flow: Two-step login with 10-digit mobile validation, theme-aware HTML5 Canvas CAPTCHA with refresh, and interactive OTP modal (60s countdown timer, resend, session-gated routing).",
-      "Multi-Criteria Number Search: Search engine across Premium & Non-Premium categories, dynamically loading telecom circles from master APIs with 3-digit pattern filtering (Contains, Starts With, Ends With) & numerology sum (1–9).",
-      "Interactive Selection & 72-Hour Reservation: Modal number selection displaying circle tags, numerology sums, and pricing, followed by reservation ticket review & submission locking the number for 72 hours.",
-      "Responsive UI & Light/Dark Theme: Modular React layout (Header, collapsible mobile Sidebar, Dashboard Home, Footer) with CSS custom properties, OS color-scheme detection, and localStorage persistence.",
-      "Runtime Config & Containerized Deployment: Externalized API endpoints (db_url, sim_url) into runtime config.json and packaged via multi-stage Node/Nginx Docker image with SPA fallback routing."
+      "OTP and CAPTCHA Authentication Flow: Implemented a two-step login with 10-digit mobile validation, theme-aware HTML5 Canvas CAPTCHA with refresh, and an interactive OTP modal featuring a 60-second timer and resend flow.",
+      "Multi-Criteria Number Search: Built a search engine across Premium and non-Premium categories, dynamically loading telecom circles from master APIs with 3-digit pattern filtering (Contains, Starts With, Ends With) and numerology sums (1–9).",
+      "Interactive Selection and 72-Hour Reservation: Created a modal number selection workflow displaying circle tags, numerology sums, and pricing, followed by reservation ticket review and submission locking the number for 72 hours.",
+      "Responsive UI and Light/Dark Theme: Designed a modular React layout (Header, collapsible mobile Sidebar, Dashboard Home, and Footer) with CSS custom properties, OS color-scheme detection, and localStorage persistence.",
+      "Runtime Config and Containerized Deployment: Externalized API endpoints into runtime configuration and packaged the app via a multi-stage Node and Nginx Docker image with SPA fallback routing."
     ],
     tags: ["React 19", "React Router v7", "HTML5 Canvas", "CSS3", "OTP & CAPTCHA", "Docker", "Nginx"],
     demoType: "cymn-search"
   },
   {
     id: "scm-gui",
-    title: "4. Commission on BSNL SCM GUI (BSNL c-topup Sales Channel Management)",
+    title: "4. Commission on BSNL SCM GUI (C-Topup Sales Channel Management)",
     category: "fintech-admin",
     categoryLabel: "Fintech & Commission Systems",
-    period: "20/03/2024 - Present",
+    period: dynamicExperience.period,
     client: "Bharat Sanchar Nigam Limited (BSNL)",
     role: "Frontend Developer",
-    techStack: "React 18, React Router DOM 6, Redux, TanStack Query, React Hook Form, Material React Table, Bootstrap 5, ApexCharts/Chart.js/Recharts, SheetJS, jsPDF-AutoTable, StompJS/SockJS, Docker & Nginx",
+    techStack: "React 18, React Router DOM 6, Redux, TanStack Query, React Hook Form, Material React Table, Bootstrap 5, ApexCharts, Chart.js, Recharts, SheetJS, jsPDF-AutoTable, StompJS/SockJS, Docker, and Nginx",
     featured: true,
     bannerColor: "linear-gradient(135deg, #f59e0b, #ef4444)",
     shortDesc:
-      "Enterprise SPA for BSNL c-topup telecom recharge & SIM distribution (~85 screens) managing dealer hierarchies, wallet balances, plans, denominations, multi-tier commissions, bulk transactions & audit reporting.",
+      "Enterprise SPA for BSNL C-Topup telecom recharge and SIM distribution (85+ screens) managing dealer hierarchies, wallet balances, plans, denominations, commissions, and audit reporting.",
     description:
-      "Enterprise SPA for BSNL c-topup telecom recharge & SIM distribution (~85 screens) managing dealer hierarchies, wallet balances, plans, denominations, multi-tier commissions, bulk transactions & audit reporting:",
+      "Enterprise SPA for BSNL C-Topup telecom recharge and SIM distribution (85+ screens) managing dealer hierarchies, wallet balances, plans, denominations, multi-tier commissions, bulk transactions, and audit reporting.",
     deliverables: [
-      "Role-Based Commission & Denomination Access: Permission-gated sidebar navigation & protected routes for Bulk Denomination and Prepaid, Postpaid, and Landline Commission modules (Admin Support Role ID 6).",
-      "Bulk CSV Upload & Validation Workflows: Bulk create/delete uploaders with client-side CSV schema/row validation, OTP-verified API submission, batch ID tracking, and downloadable error-record CSVs for failed rows.",
-      "Zone & Circle Analytics Export & Dashboards: Cascading Zone/Circle filtering for OTP-authenticated bulk CSV downloads (progress/timeout handling) and date-range batch summary reports with audit details.",
-      "Microservice & Runtime Config Integration: Integrated bulk commission & denomination workflows with data-migration and master-data REST APIs via runtime ConfigLoader endpoints for zero-rebuild Docker/Nginx."
+      "Role-Based Commission and Denomination Access: Implemented permission-gated sidebar navigation and protected routes for Bulk Denomination and Prepaid, Postpaid, and Landline Commission modules (Admin Support Role ID 6).",
+      "Bulk CSV Upload and Validation Workflows: Engineered bulk create and delete uploaders with client-side CSV schema and row validation, OTP-verified API submission, batch ID tracking, and downloadable error-record CSVs.",
+      "Zone and Circle Analytics Export: Integrated cascading zone and circle filtering for OTP-authenticated bulk CSV downloads (with progress and timeout handling) and date-range batch summary reports with audit details.",
+      "Microservice and Runtime Config Integration: Connected bulk commission and denomination workflows to data-migration and master-data REST APIs via a runtime config loader for zero-rebuild Docker and Nginx deployments."
     ],
-    modulesSummaryLabel: "Major Functionalities & Portal Scope:",
+    modulesSummaryLabel: "Major Functionalities and Portal Scope:",
     modulesSummary:
-      "HRMS ID & OTP login across ~85 screens with idle auto-logout; Dealer/franchise onboarding, hierarchy tree, MPIN resets, wallet adjustments, stock cancellation & bulk recharge/purge; FRC/OTF/postpaid/landline/MNP/CBP/CAF/FOS/SIM-upgrade commissions; VAREP monitoring, deferred invoice approvals & CSV/Excel/PDF exports.",
+      "HRMS ID and OTP login across 85+ screens with idle auto-logout; dealer and franchise onboarding, hierarchy trees, MPIN resets, wallet adjustments, stock cancellation, and bulk recharge; FRC, OTF, postpaid, landline, MNP, CBP, CAF, FOS, and SIM-upgrade commissions; VAREP monitoring, deferred invoice approvals, and CSV, Excel, and PDF exports.",
     tags: ["React 18", "Redux", "TanStack Query", "React Hook Form", "Material React Table", "StompJS/SockJS", "Docker"],
     demoType: "scm-batch"
   }
