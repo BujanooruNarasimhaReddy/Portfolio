@@ -1,6 +1,7 @@
 import React from 'react';
 import { ArrowUp, Mail, Phone, MapPin } from 'lucide-react';
-import { BrandIdentity, LinkedinIcon, GithubIcon } from './BrandIcons';
+import { LinkedinIcon, GithubIcon } from './BrandIcons';
+import { BrandAvatar } from './BrandAvatar';
 import { personalInfo, dynamicExperience } from '../data/portfolioData';
 
 export function Footer() {
@@ -14,7 +15,11 @@ export function Footer() {
         <div className="footer-top">
           <div className="footer-brand">
             <div className="brand-logo mb-2">
-              <BrandIdentity />
+              <BrandAvatar />
+              <div className="brand-text">
+                <span className="brand-name">{personalInfo.fullName.toUpperCase()}</span>
+                <span className="brand-tag">Frontend Developer</span>
+              </div>
             </div>
             <p className="footer-bio">
               Frontend Developer (React.js) with {dynamicExperience.fullLabel} of experience (since March 20, 2024) building mission-critical enterprise web applications, REST APIs, and scalable BSNL telecom portals.

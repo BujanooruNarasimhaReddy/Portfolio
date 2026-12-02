@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Sun, Moon, Menu, X, FileText, Download } from 'lucide-react';
-import { BrandIdentity } from './BrandIcons';
+import { personalInfo } from '../data/portfolioData';
+import { BrandAvatar } from './BrandAvatar';
 
 export function Navbar({ theme, toggleTheme, onOpenResume }) {
   const [scrolled, setScrolled] = useState(false);
@@ -71,8 +72,12 @@ export function Navbar({ theme, toggleTheme, onOpenResume }) {
     <header className={`navbar-wrapper ${scrolled ? 'navbar-scrolled' : ''}`}>
       <div className="container nav-container">
         {/* Brand */}
-        <a href="#hero" className="brand-logo" aria-label="BUJANOORU NARASIMHA REDDY Home" onClick={handleLinkClick}>
-          <BrandIdentity />
+        <a href="#hero" className="brand-logo" aria-label={`${personalInfo.fullName} Home`} onClick={handleLinkClick}>
+          <BrandAvatar />
+          <div className="brand-text">
+            <span className="brand-name">{personalInfo.fullName.toUpperCase()}</span>
+            <span className="brand-tag">Frontend Developer</span>
+          </div>
         </a>
 
         {/* Desktop Nav */}
