@@ -2826,26 +2826,18 @@ button {
   white-space: nowrap;
 }
 .cv-bullet-list {
-  list-style: none;
-  padding: 0;
+  list-style-type: disc;
+  padding-left: 15px;
   margin: 0;
 }
 .cv-bullet-list li {
-  position: relative;
-  padding-left: 11px;
   margin-bottom: 3px;
   font-size: 9.5px;
   line-height: 1.38;
   color: #1e293b;
 }
-.cv-bullet-list li::before {
-  content: "•";
-  position: absolute;
-  left: 1px;
-  color: #0f172a;
-  font-weight: bold;
-  font-size: 11px;
-  line-height: 1.1;
+.cv-bullet-list li::marker {
+  color: #0284c7;
 }
 .cv-bullet-list li strong {
   color: #0f172a;

@@ -206,11 +206,27 @@ export function ResumeModal({ isOpen, onClose, showToast }) {
                     </span>
                     <span className="cv-sep">|</span>
                     <span><strong>Location:</strong> {personalInfo.location}</span>
+                  </div>
+                  <div className="cv-contact-line" style={{ marginTop: '3px' }}>
+                    <span>
+                      <strong>Portfolio:</strong>{' '}
+                      <a href={personalInfo.portfolioUrl} target="_blank" rel="noopener noreferrer">
+                        narasimhareddy-portfolio.netlify.app
+                      </a>
+                    </span>
                     <span className="cv-sep">|</span>
                     <span>
-                      <a href={personalInfo.socials.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                      {' • '}
-                      <a href={personalInfo.socials.github} target="_blank" rel="noopener noreferrer">GitHub</a>
+                      <strong>LinkedIn:</strong>{' '}
+                      <a href={personalInfo.socials.linkedin} target="_blank" rel="noopener noreferrer">
+                        linkedin.com/in/bujanooru-narasimha
+                      </a>
+                    </span>
+                    <span className="cv-sep">|</span>
+                    <span>
+                      <strong>GitHub:</strong>{' '}
+                      <a href={personalInfo.socials.github} target="_blank" rel="noopener noreferrer">
+                        github.com/BujanooruNarasimhaReddy
+                      </a>
                     </span>
                   </div>
                 </div>
@@ -225,11 +241,11 @@ export function ResumeModal({ isOpen, onClose, showToast }) {
             </div>
             <div className="cv-summary-card">
               <strong>{personalInfo.role}</strong> with <strong>{dynamicExperience.fullLabel} of experience</strong>{' '}
-              (since March 20, 2024) building responsive, mission-critical enterprise web applications using React.js and modern JavaScript (ES6+).
-              Proven expertise in translating UI/UX wireframes into reusable component architectures, integrating RESTful APIs
-              with role-based JWT security, and engineering client-side Excel (SheetJS) &amp; PDF (jsPDF) reporting engines for
-              large-scale BSNL telecom portals. Seeking a challenging frontend role to deliver high-impact user experiences while
-              growing toward senior-level responsibilities.
+              (since March 20, 2024) designing and delivering responsive, mission-critical enterprise web applications using
+              React.js, JavaScript (ES6+), Redux, and TanStack Query. Proven expertise in translating UI/UX wireframes into
+              modular component architectures, integrating RESTful APIs with JWT and Role-Based Access Control (RBAC), building
+              real-time telemetry dashboards, and engineering client-side Excel (SheetJS) and PDF (jsPDF) reporting engines for
+              large-scale BSNL telecom portals across 54.8M+ devices.
             </div>
 
             {/* Technical Skills Table */}
@@ -304,7 +320,7 @@ export function ResumeModal({ isOpen, onClose, showToast }) {
             {/* Page 1 Footer */}
             <div className="cv-footer">
               <span>
-                {personalInfo.name} — {personalInfo.role} •{' '}
+                {personalInfo.fullName} — {personalInfo.role} •{' '}
                 <a href={`mailto:${personalInfo.email}`}>{personalInfo.email}</a>
               </span>
               <span>Page 1 of 2</span>
@@ -327,7 +343,7 @@ export function ResumeModal({ isOpen, onClose, showToast }) {
                 </div>
                 <div className="cv-proj-sub">
                   Role: {project.role}
-                  {project.client && project.id !== 'bsnl-cymn' ? ` | Client: ${project.client}` : ''}
+                  {project.client ? ` | Client: ${project.client}` : ''}
                   {` | Stack: ${project.techStack}`}
                 </div>
                 <p className="cv-proj-intro">{project.description}</p>
@@ -368,7 +384,7 @@ export function ResumeModal({ isOpen, onClose, showToast }) {
             {/* Page 2 Footer */}
             <div className="cv-footer">
               <span>
-                {personalInfo.name} — {personalInfo.role} •{' '}
+                {personalInfo.fullName} — {personalInfo.role} •{' '}
                 <a href={`mailto:${personalInfo.email}`}>{personalInfo.email}</a>
               </span>
               <span>Page 2 of 2</span>
