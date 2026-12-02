@@ -201,13 +201,13 @@ HTML_CONTENT = f"""<!DOCTYPE html>
   }}
   .skills-label {{
     background: #f8fafc;
-    padding: 6px 9px;
+    padding: 7px 9px;
     font-size: 8.9px;
     font-weight: 700;
     color: #0f172a;
     border-right: 1px solid #e2e8f0;
     display: flex;
-    align-items: center;
+    align-items: flex-start;
   }}
   .skills-values {{
     padding: 5.5px 9px;
