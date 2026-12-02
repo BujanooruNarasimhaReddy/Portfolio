@@ -1,4 +1,36 @@
-import React from 'react';
+import React, { useState } from 'react';
+import { personalInfo } from '../data/portfolioData';
+
+export function BrandAvatar() {
+  const [imgFailed, setImgFailed] = useState(false);
+
+  return (
+    <div className="brand-icon brand-icon--avatar">
+      {!imgFailed && personalInfo.avatarUrl ? (
+        <img
+          src={personalInfo.avatarUrl}
+          alt={personalInfo.fullName}
+          className="brand-avatar-img"
+          onError={() => setImgFailed(true)}
+        />
+      ) : (
+        <span>NR</span>
+      )}
+    </div>
+  );
+}
+
+export function BrandIdentity({ className = '' }) {
+  return (
+    <>
+      <BrandAvatar />
+      <div className={`brand-text ${className}`.trim()}>
+        <span className="brand-name">{personalInfo.fullName.toUpperCase()}</span>
+        <span className="brand-tag">Frontend Developer</span>
+      </div>
+    </>
+  );
+}
 
 export function LinkedinIcon({ size = 16, className = '' }) {
   return (

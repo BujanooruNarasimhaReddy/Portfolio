@@ -173,8 +173,8 @@ export function Hero({ onOpenResume, showToast }) {
             <div className="avatar-card">
               <div className="avatar-img-container">
                 <img
-                  src="/avatar.jpg"
-                  alt="Bujanooru Narasimha Reddy - Frontend Developer"
+                  src={personalInfo.avatarUrl}
+                  alt={`${personalInfo.fullName} - Frontend Developer`}
                   className="avatar-img"
                   loading="eager"
                 />
