@@ -3072,6 +3072,10 @@ button {
   .cv-page {
     width: 100% !important;
     max-width: 100% !important;
+    min-height: 274mm !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
     box-shadow: none !important;
     border: none !important;
     border-radius: 0 !important;
@@ -3079,8 +3083,8 @@ button {
     margin: 0 !important;
     background: #ffffff !important;
     color: #1e293b !important;
-    font-size: 8.8pt !important;
-    line-height: 1.32 !important;
+    font-size: 9.4pt !important;
+    line-height: 1.44 !important;
     page-break-after: always !important;
     break-after: page !important;
   }
@@ -3091,8 +3095,8 @@ button {
   }
 
   .cv-avatar {
-    width: 46pt !important;
-    height: 46pt !important;
+    width: 50pt !important;
+    height: 50pt !important;
     border: 2pt solid #0284c7 !important;
   }
 
@@ -3101,39 +3105,40 @@ button {
   }
 
   .cv-role {
-    font-size: 10.5pt !important;
+    font-size: 11pt !important;
   }
 
   .cv-exp-pill {
     background: #0f172a !important;
     color: #ffffff !important;
-    font-size: 7.5pt !important;
-    padding: 3pt 8pt !important;
+    font-size: 7.8pt !important;
+    padding: 3.5pt 9pt !important;
   }
 
   .cv-header-accent-bar {
     height: 2pt !important;
     background: #0284c7 !important;
-    margin: 3pt 0 5pt 0 !important;
+    margin: 3pt 0 9pt 0 !important;
   }
 
   .cv-section-bar {
     border-bottom: 1.2pt solid #0f172a !important;
-    margin-top: 6pt !important;
-    margin-bottom: 4pt !important;
+    margin-top: 11pt !important;
+    margin-bottom: 6pt !important;
     page-break-after: avoid !important;
     break-after: avoid !important;
   }
 
   .cv-section-title {
-    font-size: 9.2pt !important;
+    font-size: 9.8pt !important;
   }
 
   .cv-summary-card {
     border: 0.8pt solid #cbd5e1 !important;
     background: #f8fafc !important;
-    padding: 6pt 8pt !important;
-    font-size: 8.2pt !important;
+    padding: 8pt 10pt !important;
+    font-size: 8.8pt !important;
+    line-height: 1.45 !important;
   }
 
   .cv-skills-table {
@@ -3141,36 +3146,36 @@ button {
   }
 
   .cv-skills-row {
-    grid-template-columns: 120pt 1fr !important;
+    grid-template-columns: 125pt 1fr !important;
     border-bottom: 0.8pt solid #e2e8f0 !important;
   }
 
   .cv-skills-label {
     background: #f8fafc !important;
-    font-size: 8pt !important;
-    padding: 4pt 7pt !important;
+    font-size: 8.4pt !important;
+    padding: 5.5pt 8pt !important;
   }
 
   .cv-skill-pill {
     background: #e0f2fe !important;
     border: 0.6pt solid #bae6fd !important;
     color: #0369a1 !important;
-    font-size: 7.3pt !important;
-    padding: 1.5pt 5pt !important;
+    font-size: 7.8pt !important;
+    padding: 2pt 6pt !important;
   }
 
   .cv-exp-period-pill {
     background: #e0f2fe !important;
     border: 0.6pt solid #bae6fd !important;
     color: #0369a1 !important;
-    font-size: 7.5pt !important;
+    font-size: 7.8pt !important;
   }
 
   .cv-project-card {
     border: 0.8pt solid #cbd5e1 !important;
     border-left: 2.5pt solid #0284c7 !important;
-    padding: 6pt 8pt !important;
-    margin-bottom: 5pt !important;
+    padding: 8pt 10pt !important;
+    margin-bottom: 10pt !important;
     break-inside: avoid !important;
   }
 
@@ -3182,34 +3187,35 @@ button {
   }
 
   .cv-proj-title {
-    font-size: 9pt !important;
+    font-size: 9.5pt !important;
   }
 
   .cv-proj-period {
     background: #e0f2fe !important;
     border: 0.6pt solid #bae6fd !important;
     color: #0369a1 !important;
-    font-size: 7.2pt !important;
-    padding: 1pt 5pt !important;
+    font-size: 7.6pt !important;
+    padding: 1.5pt 6pt !important;
     white-space: nowrap !important;
   }
 
   .cv-proj-sub {
-    font-size: 7.8pt !important;
+    font-size: 8.2pt !important;
   }
 
   .cv-proj-intro,
   .cv-bullet-list li {
-    font-size: 7.9pt !important;
-    line-height: 1.28 !important;
+    font-size: 8.4pt !important;
+    line-height: 1.38 !important;
+    margin-bottom: 3pt !important;
   }
 
   .cv-modules-banner {
     border: 0.8pt solid #bae6fd !important;
     border-left: 2.5pt solid #0284c7 !important;
     background: #f0f9ff !important;
-    font-size: 7.3pt !important;
-    padding: 4pt 7pt !important;
+    font-size: 7.8pt !important;
+    padding: 5pt 8pt !important;
   }
 
   .cv-edu-thead {

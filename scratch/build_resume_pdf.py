@@ -41,7 +41,7 @@ HTML_CONTENT = f"""<!DOCTYPE html>
 <style>
   @page {{
     size: A4 portrait;
-    margin: 7mm 10mm 7mm 10mm;
+    margin: 9mm 10mm 8mm 10mm;
   }}
   * {{
     box-sizing: border-box;
@@ -52,15 +52,15 @@ HTML_CONTENT = f"""<!DOCTYPE html>
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     color: #1e293b;
     background: #ffffff;
-    font-size: 9.2px;
-    line-height: 1.32;
+    font-size: 10px;
+    line-height: 1.46;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }}
   .page {{
     width: 100%;
-    min-height: 281mm;
-    max-height: 282mm;
+    min-height: 278mm;
+    max-height: 279mm;
     page-break-after: always;
     break-after: page;
     display: flex;
@@ -73,22 +73,25 @@ HTML_CONTENT = f"""<!DOCTYPE html>
   }}
   .page-content {{
     flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
   }}
 
   /* Header */
   .resume-header {{
     display: flex;
     align-items: center;
-    gap: 12px;
-    padding-bottom: 5px;
+    gap: 14px;
+    padding-bottom: 8px;
   }}
   .avatar {{
-    width: 54px;
-    height: 54px;
+    width: 62px;
+    height: 62px;
     border-radius: 50%;
     object-fit: cover;
     object-position: center top;
-    border: 2px solid #0284c7;
+    border: 2.5px solid #0284c7;
     flex-shrink: 0;
   }}
   .header-main {{
@@ -100,40 +103,40 @@ HTML_CONTENT = f"""<!DOCTYPE html>
     align-items: flex-start;
   }}
   .name {{
-    font-size: 20px;
+    font-size: 21px;
     font-weight: 800;
     color: #0f172a;
-    line-height: 1.1;
+    line-height: 1.12;
     letter-spacing: 0.3px;
   }}
   .role {{
-    font-size: 11.5px;
+    font-size: 12.5px;
     font-weight: 700;
     color: #0284c7;
-    margin-top: 2px;
+    margin-top: 3px;
   }}
   .exp-badge {{
     display: inline-flex;
     align-items: center;
-    gap: 5px;
+    gap: 6px;
     background: #0f172a;
     color: #ffffff;
     border-radius: 9999px;
-    padding: 3.5px 9px;
-    font-size: 8px;
+    padding: 4.5px 11px;
+    font-size: 8.5px;
     font-weight: 700;
     letter-spacing: 0.4px;
     white-space: nowrap;
   }}
   .exp-dot {{
-    width: 5px;
-    height: 5px;
+    width: 6px;
+    height: 6px;
     border-radius: 50%;
     background: #38bdf8;
   }}
   .contact-line {{
-    margin-top: 4px;
-    font-size: 8.8px;
+    margin-top: 6px;
+    font-size: 9.2px;
     color: #334155;
   }}
   .contact-line strong {{
@@ -149,22 +152,22 @@ HTML_CONTENT = f"""<!DOCTYPE html>
     color: #cbd5e1;
   }}
   .header-accent-bar {{
-    height: 2px;
+    height: 2.5px;
     background: #0284c7;
-    margin: 2px 0 6px 0;
+    margin: 2px 0 12px 0;
   }}
 
   /* Section Heading */
   .section-bar {{
-    border-bottom: 1.3px solid #0f172a;
-    padding-bottom: 2px;
-    margin-top: 7px;
-    margin-bottom: 5px;
+    border-bottom: 1.5px solid #0f172a;
+    padding-bottom: 3px;
+    margin-top: 15px;
+    margin-bottom: 8px;
   }}
   .section-title {{
-    font-size: 9.8px;
+    font-size: 10.8px;
     font-weight: 800;
-    letter-spacing: 0.4px;
+    letter-spacing: 0.45px;
     color: #0f172a;
     text-transform: uppercase;
   }}
@@ -172,11 +175,11 @@ HTML_CONTENT = f"""<!DOCTYPE html>
   /* Summary Card */
   .summary-card {{
     border: 1px solid #cbd5e1;
-    border-radius: 4px;
-    padding: 6px 9px;
+    border-radius: 5px;
+    padding: 10px 13px;
     background: #f8fafc;
-    font-size: 8.8px;
-    line-height: 1.36;
+    font-size: 9.7px;
+    line-height: 1.5;
     color: #1e293b;
   }}
   .summary-card strong {{
@@ -186,12 +189,12 @@ HTML_CONTENT = f"""<!DOCTYPE html>
   /* Skills Table */
   .skills-table {{
     border: 1px solid #cbd5e1;
-    border-radius: 4px;
+    border-radius: 5px;
     overflow: hidden;
   }}
   .skills-row {{
     display: grid;
-    grid-template-columns: 138px 1fr;
+    grid-template-columns: 150px 1fr;
     border-bottom: 1px solid #e2e8f0;
   }}
   .skills-row:last-child {{
@@ -199,8 +202,8 @@ HTML_CONTENT = f"""<!DOCTYPE html>
   }}
   .skills-label {{
     background: #f8fafc;
-    padding: 4.5px 8px;
-    font-size: 8.5px;
+    padding: 7px 10px;
+    font-size: 9.2px;
     font-weight: 700;
     color: #0f172a;
     border-right: 1px solid #e2e8f0;
@@ -208,21 +211,21 @@ HTML_CONTENT = f"""<!DOCTYPE html>
     align-items: center;
   }}
   .skills-values {{
-    padding: 4px 8px;
+    padding: 6px 10px;
     display: flex;
     flex-wrap: wrap;
-    gap: 3.5px;
+    gap: 5px;
     align-items: center;
   }}
   .skill-pill {{
     display: inline-block;
-    padding: 1.5px 6px;
-    font-size: 8px;
+    padding: 2.5px 8px;
+    font-size: 8.8px;
     font-weight: 600;
     color: #0369a1;
     background: #e0f2fe;
     border: 1px solid #bae6fd;
-    border-radius: 3px;
+    border-radius: 4px;
     white-space: nowrap;
   }}
 
@@ -231,21 +234,21 @@ HTML_CONTENT = f"""<!DOCTYPE html>
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 3px;
+    margin-bottom: 6px;
   }}
   .exp-role {{
-    font-size: 9.5px;
+    font-size: 10.5px;
     font-weight: 800;
     color: #0f172a;
   }}
   .exp-period {{
-    font-size: 8px;
+    font-size: 8.6px;
     font-weight: 700;
     color: #0369a1;
     background: #e0f2fe;
     border: 1px solid #bae6fd;
     border-radius: 9999px;
-    padding: 1.5px 8px;
+    padding: 2.5px 10px;
     white-space: nowrap;
   }}
 
@@ -257,20 +260,20 @@ HTML_CONTENT = f"""<!DOCTYPE html>
   }}
   .bullet-list li {{
     position: relative;
-    padding-left: 10px;
-    margin-bottom: 2.2px;
-    font-size: 8.4px;
-    line-height: 1.32;
+    padding-left: 12px;
+    margin-bottom: 4.5px;
+    font-size: 9.3px;
+    line-height: 1.44;
     color: #1e293b;
   }}
   .bullet-list li::before {{
     content: "•";
     position: absolute;
-    left: 1px;
+    left: 2px;
     color: #0f172a;
     font-weight: bold;
-    font-size: 10px;
-    line-height: 1.1;
+    font-size: 11px;
+    line-height: 1.15;
   }}
   .bullet-list li strong {{
     color: #0f172a;
@@ -279,11 +282,11 @@ HTML_CONTENT = f"""<!DOCTYPE html>
   /* Project Cards */
   .project-card {{
     border: 1px solid #cbd5e1;
-    border-left: 3px solid #0284c7;
-    border-radius: 4px;
-    padding: 6px 9px;
+    border-left: 3.5px solid #0284c7;
+    border-radius: 5px;
+    padding: 11px 13px;
     background: #ffffff;
-    margin-bottom: 6px;
+    margin-bottom: 14px;
   }}
   .project-header {{
     display: flex;
@@ -292,44 +295,44 @@ HTML_CONTENT = f"""<!DOCTYPE html>
     gap: 8px;
   }}
   .project-title {{
-    font-size: 9.6px;
+    font-size: 10.6px;
     font-weight: 800;
     color: #0f172a;
   }}
   .project-period {{
-    font-size: 7.8px;
+    font-size: 8.4px;
     font-weight: 700;
     color: #0369a1;
     background: #e0f2fe;
     border: 1px solid #bae6fd;
     border-radius: 9999px;
-    padding: 1px 7px;
+    padding: 2px 8px;
     white-space: nowrap;
     flex-shrink: 0;
   }}
   .project-sub {{
-    font-size: 8.2px;
+    font-size: 9px;
     font-weight: 700;
     color: #0284c7;
-    margin: 1.5px 0 3px 0;
-    line-height: 1.28;
+    margin: 3px 0 5px 0;
+    line-height: 1.38;
   }}
   .project-intro {{
-    font-size: 8.4px;
-    line-height: 1.32;
+    font-size: 9.2px;
+    line-height: 1.42;
     color: #334155;
-    margin-bottom: 3px;
+    margin-bottom: 5px;
   }}
   .modules-banner {{
     border: 1px solid #bae6fd;
     border-left: 3px solid #0284c7;
-    border-radius: 3px;
-    padding: 4.5px 7.5px;
+    border-radius: 4px;
+    padding: 6.5px 10px;
     background: #f0f9ff;
-    font-size: 7.9px;
-    line-height: 1.3;
+    font-size: 8.7px;
+    line-height: 1.4;
     color: #0c4a6e;
-    margin-top: 4px;
+    margin-top: 6px;
   }}
   .modules-banner strong {{
     color: #0369a1;
@@ -338,24 +341,24 @@ HTML_CONTENT = f"""<!DOCTYPE html>
   /* Education Table */
   .edu-table {{
     border: 1px solid #cbd5e1;
-    border-radius: 4px;
+    border-radius: 5px;
     overflow: hidden;
   }}
   .edu-thead {{
     display: grid;
-    grid-template-columns: 1.1fr 1.6fr 0.55fr;
+    grid-template-columns: 1.1fr 1.6fr 0.6fr;
     background: #0f172a;
     color: #ffffff;
-    font-size: 8px;
+    font-size: 8.6px;
     font-weight: 700;
-    letter-spacing: 0.3px;
-    padding: 5px 8px;
+    letter-spacing: 0.4px;
+    padding: 7px 10px;
   }}
   .edu-row {{
     display: grid;
-    grid-template-columns: 1.1fr 1.6fr 0.55fr;
-    padding: 6px 8px;
-    font-size: 8.5px;
+    grid-template-columns: 1.1fr 1.6fr 0.6fr;
+    padding: 9px 10px;
+    font-size: 9.3px;
     color: #1e293b;
     align-items: center;
   }}
@@ -370,8 +373,9 @@ HTML_CONTENT = f"""<!DOCTYPE html>
     justify-content: space-between;
     align-items: center;
     border-top: 1px solid #e2e8f0;
-    padding-top: 4px;
-    font-size: 8px;
+    padding-top: 6px;
+    margin-top: 8px;
+    font-size: 8.5px;
     color: #64748b;
   }}
   .resume-footer a {{
